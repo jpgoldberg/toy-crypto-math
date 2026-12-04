@@ -128,7 +128,9 @@ class TestMantissa:
             (SQRT2, 32, 0xB504F333),
         ],
     )
-    def test_mantissa(self, input_float: float, precision: int, expected: int):
+    def test_mantissa(
+        self, input_float: float, precision: int, expected: int
+    ) -> None:
         m = utils.mantissa_to_int(input_float, prec=precision)
         assert m == expected
 
@@ -141,7 +143,7 @@ class TestMantissa:
             (SQRT2, 53),
         ],
     )
-    def test_mantissa_length(self, input_float: float, precision: int):
+    def test_mantissa_length(self, input_float: float, precision: int) -> None:
         m = utils.mantissa_to_int(input_float, prec=precision)
         assert m.bit_length() == precision
 

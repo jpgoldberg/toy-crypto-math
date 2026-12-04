@@ -1,15 +1,27 @@
 import hashlib
+import logging
 import math
 import secrets
 from collections.abc import Callable, Mapping
 from dataclasses import dataclass
 from hmac import compare_digest
 from math import gcd, lcm
+from typing import Final
 
 from . import utils
 from .nt import modinv, probably_prime
 
+logger = logging.getLogger(__name__)
+
 _DEFAULT_E = 65537
+
+MIN_STD_KEYSIZE: Final[int] = 2048
+"""
+Minimum standard keysize in bits
+
+We allow smaller keys, but will issue warnings
+when those are created.
+"""
 
 
 def default_e() -> int:
@@ -241,6 +253,10 @@ class Oaep:
 class PublicKey:
     def __init__(self, modulus: int, public_exponent: int) -> None:
         """Public key from public values."""
+        if modulus.bit_length() < MIN_STD_KEYSIZE:
+            logger.warning(
+                f"Keysize ({modulus.bit_length()}) is smaller than required ({MIN_STD_KEYSIZE})"
+            )
         self._N = modulus
         self._e = public_exponent
 
@@ -270,7 +286,7 @@ class PublicKey:
         finite group mod N, self._N would be converted to that before
         comparison and self._N ≡ 0 (mod self._N).
         """
-        if not int(message) < self._N:
+        if not int(message) < self._N:  # type: ignore[unnecessary-type-conversion]
             raise ValueError("Message too big")
 
         return pow(base=message, exp=self._e, mod=self._N)
@@ -318,12 +334,12 @@ class PublicKey:
 
         k = (self.N.bit_length() + 7) // 8  # length of N in bytes
 
-        if len(message) > k - 2 * h.digest_size - 2:
-            raise ValueError("message too long")
+        ps_length = k - len(message) - 2 * h.digest_size - 2
+        if ps_length < 2:
+            raise ValueError("key isn't big enough to handle this")
 
         lhash = h.function(label).digest()
 
-        ps_length = k - len(message) - 2 * h.digest_size - 2
         padding_string = bytes(ps_length)
 
         data_block = lhash + padding_string + bytes([0x01]) + message
@@ -374,6 +390,10 @@ class PrivateKey:
         self._e = pub_exponent
 
         self._N = self._p * self._q
+        if self._N.bit_length() < MIN_STD_KEYSIZE:
+            logger.warning(
+                f"Keysize ({self._N.bit_length()}) is smaller than required ({MIN_STD_KEYSIZE})"
+            )
         self._pubkey = PublicKey(self._N, self._e)
 
         self._dP = modinv(self._e, p - 1)
@@ -429,7 +449,7 @@ class PrivateKey:
         :param ciphertext: Ciphertext as :py:class:`int`
         :raises ValueError: if **ciphertext** is out of range for this key.
         """
-        ciphertext = int(ciphertext)  # See comment in PublicKey.encrypt()
+        ciphertext = int(ciphertext)  # type: ignore[unnecessary-type-conversion]
 
         if ciphertext < 1 or ciphertext >= self.pub_key.N:
             raise ValueError("ciphertext is out of range")
@@ -566,7 +586,7 @@ def key_gen(
 
 
     :raises ValueError:
-        if bit_size is even smaller that the small values allowed by this toy.
+        if bit_size is even smaller than the small values allowed by this toy.
     :raises ValueError:
         if bit_size doesn't correspond to an even number of bytes.
         (This is not a requirement of standards, but is of this implementation.)
@@ -659,6 +679,11 @@ def fips186_prime_gen(
     """
 
     # We don't enforce Step 1 for this toy
+    # but we do warn
+    if n_len.bit_length() < MIN_STD_KEYSIZE:
+        logger.warning(
+            f"Keysize ({n_len.bit_length()}) is smaller than required ({MIN_STD_KEYSIZE})"
+        )
 
     # Step 2
     if not (16 <= e.bit_length() <= 256):
@@ -669,6 +694,21 @@ def fips186_prime_gen(
     # We don't do step 3
 
     prime_size = n_len // 2
+
+    # The lower bound for a prime is sqrt(2)(2^{(prime_size) – 1})
+    # and is checked in steps 4.4 and 5.4 using the
+    # most signification bits of sqrt(2)
+
+    # root2_bits = utils.mantissa_to_int(value=math.sqrt(2), prec = 32)
+    root2_bits = 0xB504F333  # the leading bits of sqrt(2)
+    root2_bits += 1  # Round up so we never allow something we shouldn't
+
+    # A nasty hack to allow us to work with very small primes
+    if prime_size < root2_bits.bit_length():
+        # We truncate this set of bits to ensure it is not larger than our prime
+        root2_bits >>= root2_bits.bit_length() - prime_size
+
+    lower_bound = root2_bits << (prime_size - root2_bits.bit_length())
 
     # Standard says p and q must differ within their 100 most significant
     # bits, but that prevents us from generating some of our standard defying
@@ -689,15 +729,16 @@ def fips186_prime_gen(
 
     i = 0  # Step 4.1
     while True:
-        p = secrets.randbits(prime_size - 2)  # Step 4.2
-        p += 0x3 << (prime_size - 2)
+        p = secrets.randbits(prime_size - 1)  # Step 4.2
+        p += 1 << (prime_size - 1)
 
         # Step 4.3 options (without options)
         if p % 2 == 0:
             p += 1
 
-        # Step 4.4 is not needed given how p is constructed
-        # if p >> (prime_size - 2) != 0x03:  continue
+        # Step 4.4
+        if p < lower_bound:
+            continue
 
         if gcd(p - 1, e) == 1:  # Step 4.5  # noqa: SIM102
             if probably_prime(p, k):
@@ -707,23 +748,28 @@ def fips186_prime_gen(
         if i >= 5 * prime_size:  # Step 4.7
             raise Exception(f"Failure generating p: i = {i}")  # noqa: TRY002
 
+    # Broken out of while loop looking for
+    logger.info(f"Prime p found after {i - 1} primality tests.")
+
     # q is much the same, but we also check that it isn't too close to p
     i = 0  # Step 5.1
     while True:
-        q = secrets.randbits(prime_size - 2)  # Step 5.2
-        q += 0x3 << (prime_size - 2)
+        q = secrets.randbits(prime_size - 1)  # Step 5.2
+        q += 1 << (prime_size - 1)
 
         if q % 2 == 0:  # Step 5.3 without options
             q += 1
 
-        # Step 5.4 is not needed given how q is constructed
-        # if q >> (prime_size - 2) != 0x03:  continue
+        # Step 5.4
+        if q < lower_bound:
+            continue
 
         if (p >> shift) == (q >> shift):  # Step 5.5
             continue
 
         if gcd(q - 1, e) == 1:  # Step 5.6  # noqa: SIM102
             if probably_prime(q, k):
+                logger.info(f"Prime q found after {i - 1} primality tests.")
                 return p, q
 
         i += 1  # Step 5.7

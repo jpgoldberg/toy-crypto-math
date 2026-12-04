@@ -113,6 +113,7 @@ class FrozenBidict[K: Hashable, V: Hashable]:
             self._fwd = {k: v for k, v in s.items()}
         elif isinstance(s, Sequence):
             self._fwd = {k: v for k, v in enumerate(s)}  # type: ignore
+        else:
             raise TypeError
 
         self._inv = {v: k for k, v in self._fwd.items()}

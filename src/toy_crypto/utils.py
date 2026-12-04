@@ -112,7 +112,7 @@ class FrozenBidict[K: Hashable, V: Hashable]:
         if isinstance(s, Mapping):
             self._fwd = {k: v for k, v in s.items()}
         elif isinstance(s, Sequence):
-            self._fwd = {k: v for k, v in enumerate(s)} # type: ignore
+            self._fwd = {k: v for k, v in enumerate(s)}  # type: ignore
             raise TypeError
 
         self._inv = {v: k for k, v in self._fwd.items()}

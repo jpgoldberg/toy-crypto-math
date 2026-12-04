@@ -32,7 +32,7 @@ from pathlib import Path
 from typing import TypeGuard, no_type_check
 
 try:
-    from warnings import deprecated  # novermin # ty: ignore[unresolved-import]
+    from warnings import deprecated  # novermin # ty: ignore[missing-module-member]
 except ImportError:
     from typing_extensions import deprecated  # novermin
 

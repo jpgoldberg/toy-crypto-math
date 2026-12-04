@@ -9,7 +9,7 @@ from collections.abc import Generator, Iterable, Iterator, Sequence
 from typing import Any, NewType, Self, TypeGuard
 
 try:
-    from warnings import deprecated  # novermin # ty: ignore[unresolved-import]
+    from warnings import deprecated  # novermin # ty: ignore[missing-module-member]
 except ImportError:
     from typing_extensions import deprecated  # novermin
 

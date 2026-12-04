@@ -5,7 +5,7 @@ from random import sample
 from typing import Annotated, Any
 
 try:
-    from warnings import deprecated  # novermin # ty: ignore[unresolved-import]
+    from warnings import deprecated  # novermin # ty: ignore[missing-module-member]
 except ImportError:
     from typing_extensions import deprecated  # novermin
 from .bit_utils import hamming_distance

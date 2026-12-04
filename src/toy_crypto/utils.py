@@ -89,7 +89,7 @@ def xor(message: bytes | Iterator[Byte], pad: bytes) -> bytes:
     return bytes([b for b in Xor(message, pad)])
 
 
-class FrozenBidict[K: Hashable | int, V: Hashable]:
+class FrozenBidict[K: Hashable, V: Hashable]:
     """A bidirectional dictionary-like object.
 
     This is a very limited utility just for specific
@@ -110,10 +110,9 @@ class FrozenBidict[K: Hashable | int, V: Hashable]:
         self._fwd: Mapping[K, V]
         self._inv: Mapping[V, K]
         if isinstance(s, Mapping):
-            self._fwd = {k: v for k, v in s.items()}  # type: ignore[invalid-assignment]
+            self._fwd = {k: v for k, v in s.items()}
         elif isinstance(s, Sequence):
-            self._fwd = {k: v for k, v in enumerate(s)}  # type: ignore[misc]
-        else:
+            self._fwd = {k: v for k, v in enumerate(s)} # type: ignore
             raise TypeError
 
         self._inv = {v: k for k, v in self._fwd.items()}
@@ -265,7 +264,7 @@ def nearest_multiple(n: int, factor: int, direction: str = "round") -> int:
     n = abs(n)
 
     q, r = divmod(n, factor)
-    prev: int = int(q) * factor
+    prev: int = q * factor
     next: int = prev + factor
 
     match direction:

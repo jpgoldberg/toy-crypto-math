@@ -2,7 +2,7 @@ import math
 from typing import Literal, assert_never
 
 try:
-    from warnings import deprecated  # novermin # ty: ignore[unresolved-import]
+    from warnings import deprecated  # novermin # ty: ignore[missing-module-member]
 except ImportError:
     from typing_extensions import deprecated  # novermin
 

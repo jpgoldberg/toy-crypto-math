@@ -1,7 +1,7 @@
 requires = ["tox>=4", "tox-uv>=1"]
 
 # Update this when project python_version is changed
-env_list = ["3.14", "3.13", "3.12.16"]
+env_list = ["3.15", "3.14", "3.13", "3.12.16"]
 
 runner = "uv-venv-lock-runner"
 
@@ -15,6 +15,7 @@ deps = ["pytest >= 8", "bitarray>=3"]
 commands = [[ "pytest", { replace = "posargs", default = ["tests"], extend = true } ]]
 
 [gh.python]
+"3.15" = [3.15]
 "3.14" = ["3.14"]
 "3.13" = ["3.13"]
 "3.12" = ["3.12"]

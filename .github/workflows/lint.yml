@@ -22,9 +22,9 @@ jobs:
           cache-dependency-glob: "uv.lock"
     
       - name: ruff format
-        run: uv run --group lint ruff format --check .
+        run: uv run --group lint ruff format --check
 
       - name: ruff check
-        run: uv run --group lint ruff check .
+        run: uv run --group lint ruff check
   
     

@@ -2,7 +2,7 @@
 
 [![PyPI](https://img.shields.io/pypi/v/toycrypto?label=pypi%20package)][published]
 [![Documentation][doc-build-badge]][documentation]
-[![mypy status][type-badge]](https://mypy.readthedocs.io/en/stable/)
+[![Type check status][type-badge]](https://pyrefly.org)
 [![ruff status][lint-badge]](https://docs.astral.sh/ruff/)
 [![pytest status][test-badge]](https://docs.pytest.org/en/stable/)
 ![Doctest status][doctest-badge]

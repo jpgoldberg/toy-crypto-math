@@ -7,13 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- Tested with Python 3.14
+- Tested with Python 3.14 and Python 3.15
 - `nt.rabin_miller_witness` to return witness that proved compositeness.
 - `vigenere.Alphebet.keygen`
+- `utils.mantissa_to_int`
 
 ### Deprecations
 
 - The entire wycheproof module is deprecated
+- Support for Python 3.12 may end before its end of life.
 
 ### Fixed
 
@@ -24,13 +26,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Improved lower bound for RSA prime selection
 - Improved test automation for multiple versions of Python
 - Other improvements in building and testing automations
-- Updated linters (ruff ruff 0.17.3, mypy, 2.5.1, pyrefly 1.4.0)
+- Updated linters (ruff ruff 0.17.6, mypy, 2.4.1, pyrefly 1.5.2)
 - Pass tests for stricter/updated linting
+- Improved logging in several modules.
 
 ### Documentation
 
 - Include `nt.fermat_test()` in documentation.
-- Restructed `nt` module documentation.
+- Restructured `nt` module documentation.
 
 ## 0.6.1 2025-12-30
 

@@ -23,6 +23,6 @@ jobs:
           cache-dependency-glob: "uv.lock"
     
       - name: mypy check
-        run: uv run --group lint mypy ./src
+        run: uv run pyrefly check
   
      

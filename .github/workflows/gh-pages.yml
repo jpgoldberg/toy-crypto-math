@@ -27,7 +27,7 @@ jobs:
           cache-dependency-glob: "uv.lock"
 
       - name: Install Python
-        run: uv python instaall
+        run: uv python install
 
       - name: Sphinx build
         run: uv run --group docs sphinx-build -M html "docs/source" "docs/build"

@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 
 
@@ -8,7 +7,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Security games &#8212; ToyCrypto 0.6.1 documentation</title>
+    <title>Security games &#8212; ToyCrypto 0.6.2 documentation</title>
   
   
   
@@ -27,43 +26,51 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+  <link href="../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx_paramlinks.css" />
   
   <!-- So that users can add custom icons -->
-  <script src="../_static/scripts/fontawesome.js?digest=8878045cc6db502f8baf"></script>
+  <script defer src="../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf" />
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
 
-    <script src="../_static/documentation_options.js?v=2bd037f0"></script>
+    <script src="../_static/documentation_options.js?v=1c28bd9a"></script>
     <script src="../_static/doctools.js?v=9bcbadda"></script>
     <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'modules/games';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
     <link rel="next" title="Vigenère cipher" href="vigenere.html" />
     <link rel="prev" title="Elliptic curves" href="ec.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="0.6.1" />
+  <meta name="docsearch:version" content="0.6.2" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
   </head>
-  
-  
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
-
+  <body data-default-mode="">
   
   
   <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
     <i class="fa-solid fa-arrow-up"></i>Back to top</button>
-
+  
+  
+  
   
   <dialog id="pst-search-dialog">
     
@@ -89,9 +96,9 @@
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -111,7 +118,7 @@
   
   
   
-    <p class="title logo__title">ToyCrypto (0.6.1)</p>
+    <p class="title logo__title">ToyCrypto (0.6.2)</p>
   
 </a></div>
     
@@ -141,7 +148,7 @@
 
 <li class="nav-item current active">
   <a class="nav-link nav-internal" href="index.html">
-    The modules
+    Modules
   </a>
 </li>
 
@@ -163,7 +170,7 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -173,11 +180,18 @@
       
         <div class="navbar-item">
 
-<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
-  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
-  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
-  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
-</button></div>
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
       
         <div class="navbar-item"><ul class="navbar-icon-links"
     aria-label="Icon Links">
@@ -201,8 +215,7 @@
           
           
           
-          <a href="https://github.com/jpgoldberg/toy-crypto-math" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i>
-            <span class="sr-only">GitHub</span></a>
+          <a href="https://github.com/jpgoldberg/toy-crypto-math" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
         </li>
 </ul></div>
       
@@ -213,7 +226,7 @@
   
     <div class="navbar-persistent--mobile">
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -222,7 +235,7 @@
   
 
   
-    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -236,7 +249,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -268,7 +281,7 @@
 
 <li class="nav-item current active">
   <a class="nav-link nav-internal" href="index.html">
-    The modules
+    Modules
   </a>
 </li>
 
@@ -291,11 +304,18 @@
         
           <div class="navbar-item">
 
-<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
-  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
-  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
-  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
-</button></div>
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
         
           <div class="navbar-item"><ul class="navbar-icon-links"
     aria-label="Icon Links">
@@ -319,8 +339,7 @@
           
           
           
-          <a href="https://github.com/jpgoldberg/toy-crypto-math" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i>
-            <span class="sr-only">GitHub</span></a>
+          <a href="https://github.com/jpgoldberg/toy-crypto-math" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
         </li>
 </ul></div>
         
@@ -330,6 +349,7 @@
   
     <div class="sidebar-primary-items__start sidebar-primary__section">
         <div class="sidebar-primary-item">
+
 <nav class="bd-docs-nav bd-links"
      aria-label="Section Navigation">
   <p class="bd-links__title" role="heading" aria-level="1">Section Navigation</p>
@@ -345,7 +365,7 @@
 </ul>
 </details></li>
 <li class="toctree-l1"><a class="reference internal" href="ec.html">Elliptic curves</a></li>
-<li class="toctree-l1 current active"><a class="current reference internal" href="#">Security games</a></li>
+<li class="toctree-l1 current active"><a aria-current="page" class="current reference internal" href="#">Security games</a></li>
 <li class="toctree-l1"><a class="reference internal" href="vigenere.html">Vigenère cipher</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Utility modules</span></p>
@@ -410,11 +430,11 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-home"></i>
+        <i class="fa-solid fa-house"></i>
       </a>
     </li>
     
-    <li class="breadcrumb-item"><a href="index.html" class="nav-link">The modules</a></li>
+    <li class="breadcrumb-item"><a href="index.html" class="nav-link">Modules</a></li>
     
     <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">Security games</span></li>
   </ul>
@@ -530,8 +550,8 @@ be the same as each other. If they differ, then m1 was encrypted.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">game</span> <span class="o">=</span> <span class="n">IndEav</span><span class="p">(</span><span class="n">shift_keygen</span><span class="p">,</span> <span class="n">shift_encrypt</span><span class="p">)</span>
 <span class="n">game</span><span class="o">.</span><span class="n">initialize</span><span class="p">()</span>
 
-<span class="n">m0</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">&quot;AA&quot;</span>
-<span class="n">m1</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">&quot;AB&quot;</span>
+<span class="n">m0</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">"AA"</span>
+<span class="n">m1</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">"AB"</span>
 <span class="n">ctext</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">encrypt_one</span><span class="p">(</span><span class="n">m0</span><span class="p">,</span> <span class="n">m1</span><span class="p">)</span>
 
 <span class="n">guess</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="n">ctext</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">!=</span> <span class="n">ctext</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span>
@@ -548,7 +568,7 @@ be the same as each other. If they differ, then m1 was encrypted.</p>
 
 <span class="k">def</span><span class="w"> </span><span class="nf">ntp_encrypt</span><span class="p">(</span><span class="n">key</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span> <span class="n">m</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span><span class="p">:</span>
     <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">m</span><span class="p">)</span> <span class="o">&gt;</span> <span class="nb">len</span><span class="p">(</span><span class="n">key</span><span class="p">):</span>
-        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;message too long&quot;</span><span class="p">)</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"message too long"</span><span class="p">)</span>
     <span class="k">return</span> <span class="n">xor</span><span class="p">(</span><span class="n">key</span><span class="p">,</span> <span class="n">m</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -560,8 +580,8 @@ Thus the NTP is at least as secure as the random number generator.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">game</span> <span class="o">=</span> <span class="n">IndCpa</span><span class="p">(</span><span class="n">ntp_keygen</span><span class="p">,</span> <span class="n">ntp_encrypt</span><span class="p">)</span>
 <span class="n">game</span><span class="o">.</span><span class="n">initialize</span><span class="p">()</span>
 
-<span class="n">m0</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">&quot;Attack at dawn!&quot;</span>
-<span class="n">m1</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">&quot;Attack at dusk!&quot;</span>
+<span class="n">m0</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">"Attack at dawn!"</span>
+<span class="n">m1</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">"Attack at dusk!"</span>
 <span class="n">ctext1</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">encrypt_one</span><span class="p">(</span><span class="n">m0</span><span class="p">,</span> <span class="n">m1</span><span class="p">)</span>
 <span class="n">ctext2</span> <span class="o">=</span> <span class="n">game</span><span class="o">.</span><span class="n">encrypt_one</span><span class="p">(</span><span class="n">m1</span><span class="p">,</span> <span class="n">m1</span><span class="p">)</span>
 
@@ -595,16 +615,48 @@ and optionally a decryption function.</p>
 
 <dl class="py data">
 <dt class="sig sig-object py" id="toy_crypto.sec_games.KeyGenerator">
-<span class="sig-prename descclassname"><span class="pre">toy_crypto.sec_games.</span></span><span class="sig-name descname"><span class="pre">KeyGenerator</span></span><a class="headerlink" href="#toy_crypto.sec_games.KeyGenerator" title="Link to this definition">#</a></dt>
-<dd><p>To describe key generation functions</p>
-<p>alias of <code class="xref py py-class docutils literal notranslate"><span class="pre">Callable</span></code>[[], <a class="reference internal" href="#toy_crypto.sec_games.K" title="toy_crypto.sec_games.K"><code class="xref py py-obj docutils literal notranslate"><span class="pre">K</span></code></a>]</p>
+<span class="sig-prename descclassname"><span class="pre">toy_crypto.sec_games.</span></span><span class="sig-name descname"><span class="pre">KeyGenerator</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">KeyGenerator</span></em><a class="headerlink" href="#toy_crypto.sec_games.KeyGenerator" title="Link to this definition">#</a></dt>
+<dd><p>Type alias.</p>
+<p>Type aliases are created through the type statement:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="nb">type</span> <span class="n">Alias</span> <span class="o">=</span> <span class="nb">int</span>
+</pre></div>
+</div>
+<p>In this example, Alias and int will be treated equivalently by static
+type checkers.</p>
+<p>At runtime, Alias is an instance of TypeAliasType. The __name__
+attribute holds the name of the type alias. The value of the type alias
+is stored in the __value__ attribute. It is evaluated lazily, so the
+value is computed only if the attribute is accessed.</p>
+<p>Type aliases can also be generic:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="nb">type</span> <span class="n">ListOrSet</span><span class="p">[</span><span class="n">T</span><span class="p">]</span> <span class="o">=</span> <span class="nb">list</span><span class="p">[</span><span class="n">T</span><span class="p">]</span> <span class="o">|</span> <span class="nb">set</span><span class="p">[</span><span class="n">T</span><span class="p">]</span>
+</pre></div>
+</div>
+<p>In this case, the type parameters of the alias are stored in the
+__type_params__ attribute.</p>
+<p>See PEP 695 for more information.</p>
 </dd></dl>
 
 <dl class="py data">
 <dt class="sig sig-object py" id="toy_crypto.sec_games.Cryptor">
-<span class="sig-prename descclassname"><span class="pre">toy_crypto.sec_games.</span></span><span class="sig-name descname"><span class="pre">Cryptor</span></span><a class="headerlink" href="#toy_crypto.sec_games.Cryptor" title="Link to this definition">#</a></dt>
-<dd><p>To describe encryptor/decryptor functions.</p>
-<p>alias of <code class="xref py py-class docutils literal notranslate"><span class="pre">Callable</span></code>[[<a class="reference internal" href="#toy_crypto.sec_games.K" title="toy_crypto.sec_games.K"><code class="xref py py-obj docutils literal notranslate"><span class="pre">K</span></code></a>, <code class="xref py py-class docutils literal notranslate"><span class="pre">bytes</span></code>], <code class="xref py py-class docutils literal notranslate"><span class="pre">bytes</span></code>]</p>
+<span class="sig-prename descclassname"><span class="pre">toy_crypto.sec_games.</span></span><span class="sig-name descname"><span class="pre">Cryptor</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">Cryptor</span></em><a class="headerlink" href="#toy_crypto.sec_games.Cryptor" title="Link to this definition">#</a></dt>
+<dd><p>Type alias.</p>
+<p>Type aliases are created through the type statement:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="nb">type</span> <span class="n">Alias</span> <span class="o">=</span> <span class="nb">int</span>
+</pre></div>
+</div>
+<p>In this example, Alias and int will be treated equivalently by static
+type checkers.</p>
+<p>At runtime, Alias is an instance of TypeAliasType. The __name__
+attribute holds the name of the type alias. The value of the type alias
+is stored in the __value__ attribute. It is evaluated lazily, so the
+value is computed only if the attribute is accessed.</p>
+<p>Type aliases can also be generic:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="nb">type</span> <span class="n">ListOrSet</span><span class="p">[</span><span class="n">T</span><span class="p">]</span> <span class="o">=</span> <span class="nb">list</span><span class="p">[</span><span class="n">T</span><span class="p">]</span> <span class="o">|</span> <span class="nb">set</span><span class="p">[</span><span class="n">T</span><span class="p">]</span>
+</pre></div>
+</div>
+<p>In this case, the type parameters of the alias are stored in the
+__type_params__ attribute.</p>
+<p>See PEP 695 for more information.</p>
 </dd></dl>
 
 </section>
@@ -613,17 +665,17 @@ and optionally a decryption function.</p>
 <p>All of the specific game classes are subclasses of the <a class="reference internal" href="#toy_crypto.sec_games.Ind" title="toy_crypto.sec_games.Ind"><code class="xref py py-class docutils literal notranslate"><span class="pre">Ind</span></code></a> class.</p>
 <dl class="py class">
 <dt class="sig sig-object py" id="toy_crypto.sec_games.Ind">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">toy_crypto.sec_games.</span></span><span class="sig-name descname"><span class="pre">Ind</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">key_gen</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Callable</span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">K</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="n"><span class="pre">encryptor</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Callable</span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">[</span></span><span class="pre">K</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">bytes</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">bytes</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="n"><span class="pre">decryptor</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Callable</span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">[</span></span><span class="pre">K</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">bytes</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">bytes</span><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">transition_table</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#toy_crypto.sec_games.TransitionTable" title="toy_crypto.sec_games.TransitionTable"><span class="pre">TransitionTable</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="reference internal" href="../_modules/toy_crypto/sec_games.html#Ind"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#toy_crypto.sec_games.Ind" title="Link to this definition">#</a></dt>
+<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">toy_crypto.sec_games.</span></span><span class="sig-name descname"><span class="pre">Ind</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">key_gen</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">KeyGenerator</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">encryptor</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Cryptor</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">decryptor</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Cryptor</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">transition_table</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#toy_crypto.sec_games.TransitionTable" title="toy_crypto.sec_games.TransitionTable"><span class="pre">TransitionTable</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="reference internal" href="../_modules/toy_crypto/sec_games.html#Ind"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#toy_crypto.sec_games.Ind" title="Link to this definition">#</a></dt>
 <dd><p>A super class for symmetric Indistinguishability games.</p>
 <p>Unless the user provides an appropriate transition table,
 no methods will be allowed.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
-<li><p><span class="target" id="toy_crypto.sec_games.Ind.params.key_gen"></span><strong>key_gen</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.sec_games.Ind.params.key_gen">¶</a> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">Callable</span></code>[[], <code class="xref py py-class docutils literal notranslate"><span class="pre">TypeVar</span></code>(<code class="docutils literal notranslate"><span class="pre">K</span></code>)]</span>)</p></li>
-<li><p><span class="target" id="toy_crypto.sec_games.Ind.params.encryptor"></span><strong>encryptor</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.sec_games.Ind.params.encryptor">¶</a> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">Callable</span></code>[[<code class="xref py py-class docutils literal notranslate"><span class="pre">TypeVar</span></code>(<code class="docutils literal notranslate"><span class="pre">K</span></code>), <code class="xref py py-class docutils literal notranslate"><span class="pre">bytes</span></code>], <code class="xref py py-class docutils literal notranslate"><span class="pre">bytes</span></code>]</span>)</p></li>
-<li><p><span class="target" id="toy_crypto.sec_games.Ind.params.decryptor"></span><strong>decryptor</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.sec_games.Ind.params.decryptor">¶</a> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Optional</span></code>[<code class="xref py py-class docutils literal notranslate"><span class="pre">Callable</span></code>[[<code class="xref py py-class docutils literal notranslate"><span class="pre">TypeVar</span></code>(<code class="docutils literal notranslate"><span class="pre">K</span></code>), <code class="xref py py-class docutils literal notranslate"><span class="pre">bytes</span></code>], <code class="xref py py-class docutils literal notranslate"><span class="pre">bytes</span></code>]]</span>, default: <code class="docutils literal notranslate"><span class="pre">None</span></code>)</p></li>
-<li><p><span class="target" id="toy_crypto.sec_games.Ind.params.transition_table"></span><strong>transition_table</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.sec_games.Ind.params.transition_table">¶</a> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Optional</span></code>[<a class="reference internal" href="#toy_crypto.sec_games.TransitionTable" title="toy_crypto.sec_games.TransitionTable"><code class="xref py py-class docutils literal notranslate"><span class="pre">TransitionTable</span></code></a>]</span>, default: <code class="docutils literal notranslate"><span class="pre">None</span></code>)</p></li>
+<li><p><span class="target" id="toy_crypto.sec_games.Ind.params.key_gen"></span><strong>key_gen</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.sec_games.Ind.params.key_gen">¶</a> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">GenericAlias</span></code>[<code class="xref py py-class docutils literal notranslate"><span class="pre">TypeVar</span></code>(<code class="docutils literal notranslate"><span class="pre">K</span></code>)]</span>)</p></li>
+<li><p><span class="target" id="toy_crypto.sec_games.Ind.params.encryptor"></span><strong>encryptor</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.sec_games.Ind.params.encryptor">¶</a> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">GenericAlias</span></code>[<code class="xref py py-class docutils literal notranslate"><span class="pre">TypeVar</span></code>(<code class="docutils literal notranslate"><span class="pre">K</span></code>)]</span>)</p></li>
+<li><p><span class="target" id="toy_crypto.sec_games.Ind.params.decryptor"></span><strong>decryptor</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.sec_games.Ind.params.decryptor">¶</a> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">GenericAlias</span></code>[<code class="xref py py-class docutils literal notranslate"><span class="pre">TypeVar</span></code>(<code class="docutils literal notranslate"><span class="pre">K</span></code>)] | <code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span>, default: <code class="docutils literal notranslate"><span class="pre">None</span></code>)</p></li>
+<li><p><span class="target" id="toy_crypto.sec_games.Ind.params.transition_table"></span><strong>transition_table</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.sec_games.Ind.params.transition_table">¶</a> (<span class="sphinx_autodoc_typehints-type"><a class="reference internal" href="#toy_crypto.sec_games.TransitionTable" title="toy_crypto.sec_games.TransitionTable"><code class="xref py py-class docutils literal notranslate"><span class="pre">TransitionTable</span></code></a> | <code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span>, default: <code class="docutils literal notranslate"><span class="pre">None</span></code>)</p></li>
 </ul>
 </dd>
 </dl>
@@ -682,14 +734,14 @@ and <a class="reference internal" href="#toy_crypto.sec_games.Ind.finalize" titl
 
 <dl class="py method">
 <dt class="sig sig-object py" id="toy_crypto.sec_games.Ind.finalize">
-<span class="sig-prename descclassname"><span class="pre">Ind.</span></span><span class="sig-name descname"><span class="pre">finalize</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">guess</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="types.html#toy_crypto.types.SupportsBool" title="toy_crypto.types.SupportsBool"><span class="pre">SupportsBool</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">bool</span></span></span><a class="reference internal" href="../_modules/toy_crypto/sec_games.html#Ind.finalize"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#toy_crypto.sec_games.Ind.finalize" title="Link to this definition">#</a></dt>
-<dd><p>True iff guess is the same as b of previously created challenger.</p>
+<span class="sig-prename descclassname"><span class="pre">Ind.</span></span><span class="sig-name descname"><span class="pre">finalize</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">guess</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">object</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">bool</span></span></span><a class="reference internal" href="../_modules/toy_crypto/sec_games.html#Ind.finalize"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#toy_crypto.sec_games.Ind.finalize" title="Link to this definition">#</a></dt>
+<dd><p>True iff <code class="docutils literal notranslate"><span class="pre">bool(guess)</span></code> is the same as challenger’s h=``b``,</p>
 <dl class="field-list simple">
-<dt class="field-odd">Raises<span class="colon">:</span></dt>
-<dd class="field-odd"><p><a class="reference internal" href="#toy_crypto.sec_games.StateError" title="toy_crypto.sec_games.StateError"><strong>StateError</strong></a> – if method called when disallowed.</p>
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><span class="target" id="toy_crypto.sec_games.Ind.finalize.params.guess"></span><strong>guess</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.sec_games.Ind.finalize.params.guess">¶</a> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></span>)</p>
 </dd>
-<dt class="field-even">Parameters<span class="colon">:</span></dt>
-<dd class="field-even"><p><span class="target" id="toy_crypto.sec_games.Ind.finalize.params.guess"></span><strong>guess</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.sec_games.Ind.finalize.params.guess">¶</a> (<span class="sphinx_autodoc_typehints-type"><a class="reference internal" href="types.html#toy_crypto.types.SupportsBool" title="toy_crypto.types.SupportsBool"><code class="xref py py-class docutils literal notranslate"><span class="pre">SupportsBool</span></code></a></span>)</p>
+<dt class="field-even">Raises<span class="colon">:</span></dt>
+<dd class="field-even"><p><a class="reference internal" href="#toy_crypto.sec_games.StateError" title="toy_crypto.sec_games.StateError"><strong>StateError</strong></a> – if method called when disallowed.</p>
 </dd>
 <dt class="field-odd">Return type<span class="colon">:</span></dt>
 <dd class="field-odd"><p><span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">bool</span></code></span></p>
@@ -736,13 +788,13 @@ and <a class="reference internal" href="#toy_crypto.sec_games.Ind.decrypt" title
 <p>The only difference between <a class="reference internal" href="#toy_crypto.sec_games.IndEav" title="toy_crypto.sec_games.IndEav"><code class="xref py py-class docutils literal notranslate"><span class="pre">IndEav</span></code></a> and <a class="reference internal" href="#toy_crypto.sec_games.IndCpa" title="toy_crypto.sec_games.IndCpa"><code class="xref py py-class docutils literal notranslate"><span class="pre">IndCpa</span></code></a> is that the latter allows multiple calls to <code class="xref py py-func docutils literal notranslate"><span class="pre">encrypt_one()</span></code>.</p>
 <dl class="py class">
 <dt class="sig sig-object py" id="toy_crypto.sec_games.IndEav">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">toy_crypto.sec_games.</span></span><span class="sig-name descname"><span class="pre">IndEav</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">key_gen</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Callable</span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">K</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="n"><span class="pre">encryptor</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Callable</span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">[</span></span><span class="pre">K</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">bytes</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">bytes</span><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="reference internal" href="../_modules/toy_crypto/sec_games.html#IndEav"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#toy_crypto.sec_games.IndEav" title="Link to this definition">#</a></dt>
+<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">toy_crypto.sec_games.</span></span><span class="sig-name descname"><span class="pre">IndEav</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">key_gen</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">KeyGenerator</span><span class="p"><span class="pre">[</span></span><span class="pre">K</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="n"><span class="pre">encryptor</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Cryptor</span><span class="p"><span class="pre">[</span></span><span class="pre">K</span><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="reference internal" href="../_modules/toy_crypto/sec_games.html#IndEav"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#toy_crypto.sec_games.IndEav" title="Link to this definition">#</a></dt>
 <dd><p>IND-EAV game.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
-<li><p><span class="target" id="toy_crypto.sec_games.IndEav.params.key_gen"></span><strong>key_gen</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.sec_games.IndEav.params.key_gen">¶</a> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">Callable</span></code>[[], <code class="xref py py-class docutils literal notranslate"><span class="pre">TypeVar</span></code>(<code class="docutils literal notranslate"><span class="pre">K</span></code>)]</span>) – A key generation function appropriate for encryptor</p></li>
-<li><p><span class="target" id="toy_crypto.sec_games.IndEav.params.encryptor"></span><strong>encryptor</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.sec_games.IndEav.params.encryptor">¶</a> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">Callable</span></code>[[<code class="xref py py-class docutils literal notranslate"><span class="pre">TypeVar</span></code>(<code class="docutils literal notranslate"><span class="pre">K</span></code>), <code class="xref py py-class docutils literal notranslate"><span class="pre">bytes</span></code>], <code class="xref py py-class docutils literal notranslate"><span class="pre">bytes</span></code>]</span>) – A function that takes a key and message and outputs ctext</p></li>
+<li><p><span class="target" id="toy_crypto.sec_games.IndEav.params.key_gen"></span><strong>key_gen</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.sec_games.IndEav.params.key_gen">¶</a> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">GenericAlias</span></code>[<code class="xref py py-class docutils literal notranslate"><span class="pre">TypeVar</span></code>(<code class="docutils literal notranslate"><span class="pre">K</span></code>)]</span>) – A key generation function appropriate for encryptor</p></li>
+<li><p><span class="target" id="toy_crypto.sec_games.IndEav.params.encryptor"></span><strong>encryptor</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.sec_games.IndEav.params.encryptor">¶</a> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">GenericAlias</span></code>[<code class="xref py py-class docutils literal notranslate"><span class="pre">TypeVar</span></code>(<code class="docutils literal notranslate"><span class="pre">K</span></code>)]</span>) – A function that takes a key and message and outputs ctext</p></li>
 </ul>
 </dd>
 <dt class="field-even">Raises<span class="colon">:</span></dt>
@@ -756,9 +808,9 @@ and <a class="reference internal" href="#toy_crypto.sec_games.Ind.decrypt" title
 <p>It can be treated like a mapping.</p>
 </dd></dl>
 
-<dd><div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">TransitionTable</span><span class="p">(</span><span class="n">table</span><span class="o">=</span><span class="p">{</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">STARTED</span><span class="p">:</span> <span class="s1">&#39;S&#39;</span><span class="o">&gt;</span><span class="p">:</span> <span class="p">{</span> <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">INITIALIZE</span><span class="p">:</span> <span class="s1">&#39;initialize&#39;</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">INITIALIZED</span><span class="p">:</span> <span class="s1">&#39;I&#39;</span><span class="o">&gt;</span><span class="p">},</span>
-                        <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">INITIALIZED</span><span class="p">:</span> <span class="s1">&#39;I&#39;</span><span class="o">&gt;</span><span class="p">:</span> <span class="p">{</span> <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">ENCRYPT_ONE</span><span class="p">:</span> <span class="s1">&#39;encrypt_one&#39;</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">CHALLENGED</span><span class="p">:</span> <span class="s1">&#39;C&#39;</span><span class="o">&gt;</span><span class="p">},</span>
-                        <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">CHALLENGED</span><span class="p">:</span> <span class="s1">&#39;C&#39;</span><span class="o">&gt;</span><span class="p">:</span> <span class="p">{</span> <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">FINALIZE</span><span class="p">:</span> <span class="s1">&#39;finalize&#39;</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">STARTED</span><span class="p">:</span> <span class="s1">&#39;S&#39;</span><span class="o">&gt;</span><span class="p">}})</span>
+<dd><div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">TransitionTable</span><span class="p">(</span><span class="n">table</span><span class="o">=</span><span class="p">{</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">STARTED</span><span class="p">:</span> <span class="s1">'S'</span><span class="o">&gt;</span><span class="p">:</span> <span class="p">{</span> <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">INITIALIZE</span><span class="p">:</span> <span class="s1">'initialize'</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">INITIALIZED</span><span class="p">:</span> <span class="s1">'I'</span><span class="o">&gt;</span><span class="p">},</span>
+                        <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">INITIALIZED</span><span class="p">:</span> <span class="s1">'I'</span><span class="o">&gt;</span><span class="p">:</span> <span class="p">{</span> <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">ENCRYPT_ONE</span><span class="p">:</span> <span class="s1">'encrypt_one'</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">CHALLENGED</span><span class="p">:</span> <span class="s1">'C'</span><span class="o">&gt;</span><span class="p">},</span>
+                        <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">CHALLENGED</span><span class="p">:</span> <span class="s1">'C'</span><span class="o">&gt;</span><span class="p">:</span> <span class="p">{</span> <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">FINALIZE</span><span class="p">:</span> <span class="s1">'finalize'</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">STARTED</span><span class="p">:</span> <span class="s1">'S'</span><span class="o">&gt;</span><span class="p">}})</span>
 </pre></div>
 </div>
 </dd><figure class="align-center" id="id3">
@@ -777,13 +829,13 @@ and <a class="reference internal" href="#toy_crypto.sec_games.Ind.decrypt" title
 
 <dl class="py class">
 <dt class="sig sig-object py" id="toy_crypto.sec_games.IndCpa">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">toy_crypto.sec_games.</span></span><span class="sig-name descname"><span class="pre">IndCpa</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">key_gen</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Callable</span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">K</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="n"><span class="pre">encryptor</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Callable</span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">[</span></span><span class="pre">K</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">bytes</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">bytes</span><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="reference internal" href="../_modules/toy_crypto/sec_games.html#IndCpa"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#toy_crypto.sec_games.IndCpa" title="Link to this definition">#</a></dt>
+<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">toy_crypto.sec_games.</span></span><span class="sig-name descname"><span class="pre">IndCpa</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">key_gen</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">KeyGenerator</span><span class="p"><span class="pre">[</span></span><span class="pre">K</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="n"><span class="pre">encryptor</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Cryptor</span><span class="p"><span class="pre">[</span></span><span class="pre">K</span><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="reference internal" href="../_modules/toy_crypto/sec_games.html#IndCpa"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#toy_crypto.sec_games.IndCpa" title="Link to this definition">#</a></dt>
 <dd><p>IND-CPA game.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
-<li><p><span class="target" id="toy_crypto.sec_games.IndCpa.params.key_gen"></span><strong>key_gen</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.sec_games.IndCpa.params.key_gen">¶</a> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">Callable</span></code>[[], <code class="xref py py-class docutils literal notranslate"><span class="pre">TypeVar</span></code>(<code class="docutils literal notranslate"><span class="pre">K</span></code>)]</span>) – A key generation function appropriate for encryptor</p></li>
-<li><p><span class="target" id="toy_crypto.sec_games.IndCpa.params.encryptor"></span><strong>encryptor</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.sec_games.IndCpa.params.encryptor">¶</a> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">Callable</span></code>[[<code class="xref py py-class docutils literal notranslate"><span class="pre">TypeVar</span></code>(<code class="docutils literal notranslate"><span class="pre">K</span></code>), <code class="xref py py-class docutils literal notranslate"><span class="pre">bytes</span></code>], <code class="xref py py-class docutils literal notranslate"><span class="pre">bytes</span></code>]</span>) – A function that takes a key and message and outputs ctext</p></li>
+<li><p><span class="target" id="toy_crypto.sec_games.IndCpa.params.key_gen"></span><strong>key_gen</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.sec_games.IndCpa.params.key_gen">¶</a> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">GenericAlias</span></code>[<code class="xref py py-class docutils literal notranslate"><span class="pre">TypeVar</span></code>(<code class="docutils literal notranslate"><span class="pre">K</span></code>)]</span>) – A key generation function appropriate for encryptor</p></li>
+<li><p><span class="target" id="toy_crypto.sec_games.IndCpa.params.encryptor"></span><strong>encryptor</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.sec_games.IndCpa.params.encryptor">¶</a> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">GenericAlias</span></code>[<code class="xref py py-class docutils literal notranslate"><span class="pre">TypeVar</span></code>(<code class="docutils literal notranslate"><span class="pre">K</span></code>)]</span>) – A function that takes a key and message and outputs ctext</p></li>
 </ul>
 </dd>
 </dl>
@@ -794,10 +846,10 @@ and <a class="reference internal" href="#toy_crypto.sec_games.Ind.decrypt" title
 <p>It can be treated like a mapping.</p>
 </dd></dl>
 
-<dd><div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">TransitionTable</span><span class="p">(</span><span class="n">table</span><span class="o">=</span><span class="p">{</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">STARTED</span><span class="p">:</span> <span class="s1">&#39;S&#39;</span><span class="o">&gt;</span><span class="p">:</span> <span class="p">{</span> <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">INITIALIZE</span><span class="p">:</span> <span class="s1">&#39;initialize&#39;</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">INITIALIZED</span><span class="p">:</span> <span class="s1">&#39;I&#39;</span><span class="o">&gt;</span><span class="p">},</span>
-                        <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">INITIALIZED</span><span class="p">:</span> <span class="s1">&#39;I&#39;</span><span class="o">&gt;</span><span class="p">:</span> <span class="p">{</span> <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">ENCRYPT_ONE</span><span class="p">:</span> <span class="s1">&#39;encrypt_one&#39;</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">CHALLENGED</span><span class="p">:</span> <span class="s1">&#39;C&#39;</span><span class="o">&gt;</span><span class="p">},</span>
-                        <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">CHALLENGED</span><span class="p">:</span> <span class="s1">&#39;C&#39;</span><span class="o">&gt;</span><span class="p">:</span> <span class="p">{</span> <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">ENCRYPT_ONE</span><span class="p">:</span> <span class="s1">&#39;encrypt_one&#39;</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">CHALLENGED</span><span class="p">:</span> <span class="s1">&#39;C&#39;</span><span class="o">&gt;</span><span class="p">,</span>
-                                                   <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">FINALIZE</span><span class="p">:</span> <span class="s1">&#39;finalize&#39;</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">STARTED</span><span class="p">:</span> <span class="s1">&#39;S&#39;</span><span class="o">&gt;</span><span class="p">}})</span>
+<dd><div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">TransitionTable</span><span class="p">(</span><span class="n">table</span><span class="o">=</span><span class="p">{</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">STARTED</span><span class="p">:</span> <span class="s1">'S'</span><span class="o">&gt;</span><span class="p">:</span> <span class="p">{</span> <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">INITIALIZE</span><span class="p">:</span> <span class="s1">'initialize'</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">INITIALIZED</span><span class="p">:</span> <span class="s1">'I'</span><span class="o">&gt;</span><span class="p">},</span>
+                        <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">INITIALIZED</span><span class="p">:</span> <span class="s1">'I'</span><span class="o">&gt;</span><span class="p">:</span> <span class="p">{</span> <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">ENCRYPT_ONE</span><span class="p">:</span> <span class="s1">'encrypt_one'</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">CHALLENGED</span><span class="p">:</span> <span class="s1">'C'</span><span class="o">&gt;</span><span class="p">},</span>
+                        <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">CHALLENGED</span><span class="p">:</span> <span class="s1">'C'</span><span class="o">&gt;</span><span class="p">:</span> <span class="p">{</span> <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">ENCRYPT_ONE</span><span class="p">:</span> <span class="s1">'encrypt_one'</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">CHALLENGED</span><span class="p">:</span> <span class="s1">'C'</span><span class="o">&gt;</span><span class="p">,</span>
+                                                   <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">FINALIZE</span><span class="p">:</span> <span class="s1">'finalize'</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">STARTED</span><span class="p">:</span> <span class="s1">'S'</span><span class="o">&gt;</span><span class="p">}})</span>
 </pre></div>
 </div>
 </dd><figure class="align-center" id="id4">
@@ -820,13 +872,13 @@ has been provided by <code class="xref py py-func docutils literal notranslate">
 The challenge ciphertext cannot be given to <code class="xref py py-func docutils literal notranslate"><span class="pre">decrypt()</span></code>.</p>
 <dl class="py class">
 <dt class="sig sig-object py" id="toy_crypto.sec_games.IndCca1">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">toy_crypto.sec_games.</span></span><span class="sig-name descname"><span class="pre">IndCca1</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">key_gen</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Callable</span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">K</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="n"><span class="pre">encryptor</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Callable</span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">[</span></span><span class="pre">K</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">bytes</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">bytes</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="n"><span class="pre">decrytpor</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Callable</span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">[</span></span><span class="pre">K</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">bytes</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">bytes</span><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="reference internal" href="../_modules/toy_crypto/sec_games.html#IndCca1"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#toy_crypto.sec_games.IndCca1" title="Link to this definition">#</a></dt>
+<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">toy_crypto.sec_games.</span></span><span class="sig-name descname"><span class="pre">IndCca1</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">key_gen</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">KeyGenerator</span><span class="p"><span class="pre">[</span></span><span class="pre">K</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="n"><span class="pre">encryptor</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Cryptor</span><span class="p"><span class="pre">[</span></span><span class="pre">K</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="n"><span class="pre">decrytpor</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Cryptor</span><span class="p"><span class="pre">[</span></span><span class="pre">K</span><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="reference internal" href="../_modules/toy_crypto/sec_games.html#IndCca1"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#toy_crypto.sec_games.IndCca1" title="Link to this definition">#</a></dt>
 <dd><p>IND-CCA1 game.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
-<li><p><span class="target" id="toy_crypto.sec_games.IndCca1.params.key_gen"></span><strong>key_gen</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.sec_games.IndCca1.params.key_gen">¶</a> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">Callable</span></code>[[], <code class="xref py py-class docutils literal notranslate"><span class="pre">TypeVar</span></code>(<code class="docutils literal notranslate"><span class="pre">K</span></code>)]</span>) – A key generation function appropriate for encryptor</p></li>
-<li><p><span class="target" id="toy_crypto.sec_games.IndCca1.params.encryptor"></span><strong>encryptor</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.sec_games.IndCca1.params.encryptor">¶</a> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">Callable</span></code>[[<code class="xref py py-class docutils literal notranslate"><span class="pre">TypeVar</span></code>(<code class="docutils literal notranslate"><span class="pre">K</span></code>), <code class="xref py py-class docutils literal notranslate"><span class="pre">bytes</span></code>], <code class="xref py py-class docutils literal notranslate"><span class="pre">bytes</span></code>]</span>) – A function that takes a key and message and outputs ctext</p></li>
+<li><p><span class="target" id="toy_crypto.sec_games.IndCca1.params.key_gen"></span><strong>key_gen</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.sec_games.IndCca1.params.key_gen">¶</a> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">GenericAlias</span></code>[<code class="xref py py-class docutils literal notranslate"><span class="pre">TypeVar</span></code>(<code class="docutils literal notranslate"><span class="pre">K</span></code>)]</span>) – A key generation function appropriate for encryptor</p></li>
+<li><p><span class="target" id="toy_crypto.sec_games.IndCca1.params.encryptor"></span><strong>encryptor</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.sec_games.IndCca1.params.encryptor">¶</a> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">GenericAlias</span></code>[<code class="xref py py-class docutils literal notranslate"><span class="pre">TypeVar</span></code>(<code class="docutils literal notranslate"><span class="pre">K</span></code>)]</span>) – A function that takes a key and message and outputs ctext</p></li>
 <li><p><span class="target" id="toy_crypto.sec_games.IndCca1.params.decryptor"></span><strong>decryptor</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.sec_games.IndCca1.params.decryptor">¶</a> – A function that takes a key and ciphertext and outputs plaintext</p></li>
 <li><p><span class="target" id="toy_crypto.sec_games.IndCca1.params.decrytpor"></span><strong>decrytpor</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.sec_games.IndCca1.params.decrytpor">¶</a> ()</p></li>
 </ul>
@@ -835,12 +887,12 @@ The challenge ciphertext cannot be given to <code class="xref py py-func docutil
 <dd class="field-even"><p><a class="reference internal" href="#toy_crypto.sec_games.StateError" title="toy_crypto.sec_games.StateError"><strong>StateError</strong></a> – if methods called in disallowed order.</p>
 </dd>
 </dl>
-<dd><div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">TransitionTable</span><span class="p">(</span><span class="n">table</span><span class="o">=</span><span class="p">{</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">STARTED</span><span class="p">:</span> <span class="s1">&#39;S&#39;</span><span class="o">&gt;</span><span class="p">:</span> <span class="p">{</span> <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">INITIALIZE</span><span class="p">:</span> <span class="s1">&#39;initialize&#39;</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">INITIALIZED</span><span class="p">:</span> <span class="s1">&#39;I&#39;</span><span class="o">&gt;</span><span class="p">},</span>
-                        <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">INITIALIZED</span><span class="p">:</span> <span class="s1">&#39;I&#39;</span><span class="o">&gt;</span><span class="p">:</span> <span class="p">{</span> <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">ENCRYPT_ONE</span><span class="p">:</span> <span class="s1">&#39;encrypt_one&#39;</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">CHALLENGED</span><span class="p">:</span> <span class="s1">&#39;C&#39;</span><span class="o">&gt;</span><span class="p">,</span>
-                                                    <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">ENCRYPT</span><span class="p">:</span> <span class="s1">&#39;encrypt&#39;</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">INITIALIZED</span><span class="p">:</span> <span class="s1">&#39;I&#39;</span><span class="o">&gt;</span><span class="p">,</span>
-                                                    <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">DECRYPT</span><span class="p">:</span> <span class="s1">&#39;decrypt&#39;</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">INITIALIZED</span><span class="p">:</span> <span class="s1">&#39;I&#39;</span><span class="o">&gt;</span><span class="p">},</span>
-                        <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">CHALLENGED</span><span class="p">:</span> <span class="s1">&#39;C&#39;</span><span class="o">&gt;</span><span class="p">:</span> <span class="p">{</span> <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">FINALIZE</span><span class="p">:</span> <span class="s1">&#39;finalize&#39;</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">STARTED</span><span class="p">:</span> <span class="s1">&#39;S&#39;</span><span class="o">&gt;</span><span class="p">,</span>
-                                                   <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">ENCRYPT</span><span class="p">:</span> <span class="s1">&#39;encrypt&#39;</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">CHALLENGED</span><span class="p">:</span> <span class="s1">&#39;C&#39;</span><span class="o">&gt;</span><span class="p">}})</span>
+<dd><div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">TransitionTable</span><span class="p">(</span><span class="n">table</span><span class="o">=</span><span class="p">{</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">STARTED</span><span class="p">:</span> <span class="s1">'S'</span><span class="o">&gt;</span><span class="p">:</span> <span class="p">{</span> <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">INITIALIZE</span><span class="p">:</span> <span class="s1">'initialize'</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">INITIALIZED</span><span class="p">:</span> <span class="s1">'I'</span><span class="o">&gt;</span><span class="p">},</span>
+                        <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">INITIALIZED</span><span class="p">:</span> <span class="s1">'I'</span><span class="o">&gt;</span><span class="p">:</span> <span class="p">{</span> <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">ENCRYPT_ONE</span><span class="p">:</span> <span class="s1">'encrypt_one'</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">CHALLENGED</span><span class="p">:</span> <span class="s1">'C'</span><span class="o">&gt;</span><span class="p">,</span>
+                                                    <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">ENCRYPT</span><span class="p">:</span> <span class="s1">'encrypt'</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">INITIALIZED</span><span class="p">:</span> <span class="s1">'I'</span><span class="o">&gt;</span><span class="p">,</span>
+                                                    <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">DECRYPT</span><span class="p">:</span> <span class="s1">'decrypt'</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">INITIALIZED</span><span class="p">:</span> <span class="s1">'I'</span><span class="o">&gt;</span><span class="p">},</span>
+                        <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">CHALLENGED</span><span class="p">:</span> <span class="s1">'C'</span><span class="o">&gt;</span><span class="p">:</span> <span class="p">{</span> <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">FINALIZE</span><span class="p">:</span> <span class="s1">'finalize'</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">STARTED</span><span class="p">:</span> <span class="s1">'S'</span><span class="o">&gt;</span><span class="p">,</span>
+                                                   <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">ENCRYPT</span><span class="p">:</span> <span class="s1">'encrypt'</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">CHALLENGED</span><span class="p">:</span> <span class="s1">'C'</span><span class="o">&gt;</span><span class="p">}})</span>
 </pre></div>
 </div>
 </dd><figure class="align-center" id="id5">
@@ -859,15 +911,15 @@ The challenge ciphertext cannot be given to <code class="xref py py-func docutil
 
 <dl class="py class">
 <dt class="sig sig-object py" id="toy_crypto.sec_games.IndCca2">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">toy_crypto.sec_games.</span></span><span class="sig-name descname"><span class="pre">IndCca2</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">key_gen</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Callable</span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">K</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="n"><span class="pre">encryptor</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Callable</span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">[</span></span><span class="pre">K</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">bytes</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">bytes</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="n"><span class="pre">decrytpor</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Callable</span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">[</span></span><span class="pre">K</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">bytes</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">bytes</span><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="reference internal" href="../_modules/toy_crypto/sec_games.html#IndCca2"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#toy_crypto.sec_games.IndCca2" title="Link to this definition">#</a></dt>
+<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">toy_crypto.sec_games.</span></span><span class="sig-name descname"><span class="pre">IndCca2</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">key_gen</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">KeyGenerator</span><span class="p"><span class="pre">[</span></span><span class="pre">K</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="n"><span class="pre">encryptor</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Cryptor</span><span class="p"><span class="pre">[</span></span><span class="pre">K</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="n"><span class="pre">decrytpor</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Cryptor</span><span class="p"><span class="pre">[</span></span><span class="pre">K</span><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="reference internal" href="../_modules/toy_crypto/sec_games.html#IndCca2"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#toy_crypto.sec_games.IndCca2" title="Link to this definition">#</a></dt>
 <dd><p>IND-CCA2 game.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
-<li><p><span class="target" id="toy_crypto.sec_games.IndCca2.params.key_gen"></span><strong>key_gen</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.sec_games.IndCca2.params.key_gen">¶</a> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">Callable</span></code>[[], <code class="xref py py-class docutils literal notranslate"><span class="pre">TypeVar</span></code>(<code class="docutils literal notranslate"><span class="pre">K</span></code>)]</span>) – A key generation function appropriate for encryptor</p></li>
-<li><p><span class="target" id="toy_crypto.sec_games.IndCca2.params.encryptor"></span><strong>encryptor</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.sec_games.IndCca2.params.encryptor">¶</a> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">Callable</span></code>[[<code class="xref py py-class docutils literal notranslate"><span class="pre">TypeVar</span></code>(<code class="docutils literal notranslate"><span class="pre">K</span></code>), <code class="xref py py-class docutils literal notranslate"><span class="pre">bytes</span></code>], <code class="xref py py-class docutils literal notranslate"><span class="pre">bytes</span></code>]</span>) – A function that takes a key and message and outputs ctext</p></li>
+<li><p><span class="target" id="toy_crypto.sec_games.IndCca2.params.key_gen"></span><strong>key_gen</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.sec_games.IndCca2.params.key_gen">¶</a> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">GenericAlias</span></code>[<code class="xref py py-class docutils literal notranslate"><span class="pre">TypeVar</span></code>(<code class="docutils literal notranslate"><span class="pre">K</span></code>)]</span>) – A key generation function appropriate for encryptor</p></li>
+<li><p><span class="target" id="toy_crypto.sec_games.IndCca2.params.encryptor"></span><strong>encryptor</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.sec_games.IndCca2.params.encryptor">¶</a> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">GenericAlias</span></code>[<code class="xref py py-class docutils literal notranslate"><span class="pre">TypeVar</span></code>(<code class="docutils literal notranslate"><span class="pre">K</span></code>)]</span>) – A function that takes a key and message and outputs ctext</p></li>
 <li><p><span class="target" id="toy_crypto.sec_games.IndCca2.params.decryptor"></span><strong>decryptor</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.sec_games.IndCca2.params.decryptor">¶</a> – A function that takes a key and ciphertext and outputs plaintext</p></li>
-<li><p><span class="target" id="toy_crypto.sec_games.IndCca2.params.decrytpor"></span><strong>decrytpor</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.sec_games.IndCca2.params.decrytpor">¶</a> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">Callable</span></code>[[<code class="xref py py-class docutils literal notranslate"><span class="pre">TypeVar</span></code>(<code class="docutils literal notranslate"><span class="pre">K</span></code>), <code class="xref py py-class docutils literal notranslate"><span class="pre">bytes</span></code>], <code class="xref py py-class docutils literal notranslate"><span class="pre">bytes</span></code>]</span>)</p></li>
+<li><p><span class="target" id="toy_crypto.sec_games.IndCca2.params.decrytpor"></span><strong>decrytpor</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.sec_games.IndCca2.params.decrytpor">¶</a> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">GenericAlias</span></code>[<code class="xref py py-class docutils literal notranslate"><span class="pre">TypeVar</span></code>(<code class="docutils literal notranslate"><span class="pre">K</span></code>)]</span>)</p></li>
 </ul>
 </dd>
 <dt class="field-even">Raises<span class="colon">:</span></dt>
@@ -881,13 +933,13 @@ The challenge ciphertext cannot be given to <code class="xref py py-func docutil
 <p>It can be treated like a mapping.</p>
 </dd></dl>
 
-<dd><div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">TransitionTable</span><span class="p">(</span><span class="n">table</span><span class="o">=</span><span class="p">{</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">STARTED</span><span class="p">:</span> <span class="s1">&#39;S&#39;</span><span class="o">&gt;</span><span class="p">:</span> <span class="p">{</span> <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">INITIALIZE</span><span class="p">:</span> <span class="s1">&#39;initialize&#39;</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">INITIALIZED</span><span class="p">:</span> <span class="s1">&#39;I&#39;</span><span class="o">&gt;</span><span class="p">},</span>
-                        <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">INITIALIZED</span><span class="p">:</span> <span class="s1">&#39;I&#39;</span><span class="o">&gt;</span><span class="p">:</span> <span class="p">{</span> <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">ENCRYPT_ONE</span><span class="p">:</span> <span class="s1">&#39;encrypt_one&#39;</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">CHALLENGED</span><span class="p">:</span> <span class="s1">&#39;C&#39;</span><span class="o">&gt;</span><span class="p">,</span>
-                                                    <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">ENCRYPT</span><span class="p">:</span> <span class="s1">&#39;encrypt&#39;</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">INITIALIZED</span><span class="p">:</span> <span class="s1">&#39;I&#39;</span><span class="o">&gt;</span><span class="p">,</span>
-                                                    <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">DECRYPT</span><span class="p">:</span> <span class="s1">&#39;decrypt&#39;</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">INITIALIZED</span><span class="p">:</span> <span class="s1">&#39;I&#39;</span><span class="o">&gt;</span><span class="p">},</span>
-                        <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">CHALLENGED</span><span class="p">:</span> <span class="s1">&#39;C&#39;</span><span class="o">&gt;</span><span class="p">:</span> <span class="p">{</span> <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">FINALIZE</span><span class="p">:</span> <span class="s1">&#39;finalize&#39;</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">STARTED</span><span class="p">:</span> <span class="s1">&#39;S&#39;</span><span class="o">&gt;</span><span class="p">,</span>
-                                                   <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">ENCRYPT</span><span class="p">:</span> <span class="s1">&#39;encrypt&#39;</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">CHALLENGED</span><span class="p">:</span> <span class="s1">&#39;C&#39;</span><span class="o">&gt;</span><span class="p">,</span>
-                                                   <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">DECRYPT</span><span class="p">:</span> <span class="s1">&#39;decrypt&#39;</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">CHALLENGED</span><span class="p">:</span> <span class="s1">&#39;C&#39;</span><span class="o">&gt;</span><span class="p">}})</span>
+<dd><div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">TransitionTable</span><span class="p">(</span><span class="n">table</span><span class="o">=</span><span class="p">{</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">STARTED</span><span class="p">:</span> <span class="s1">'S'</span><span class="o">&gt;</span><span class="p">:</span> <span class="p">{</span> <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">INITIALIZE</span><span class="p">:</span> <span class="s1">'initialize'</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">INITIALIZED</span><span class="p">:</span> <span class="s1">'I'</span><span class="o">&gt;</span><span class="p">},</span>
+                        <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">INITIALIZED</span><span class="p">:</span> <span class="s1">'I'</span><span class="o">&gt;</span><span class="p">:</span> <span class="p">{</span> <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">ENCRYPT_ONE</span><span class="p">:</span> <span class="s1">'encrypt_one'</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">CHALLENGED</span><span class="p">:</span> <span class="s1">'C'</span><span class="o">&gt;</span><span class="p">,</span>
+                                                    <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">ENCRYPT</span><span class="p">:</span> <span class="s1">'encrypt'</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">INITIALIZED</span><span class="p">:</span> <span class="s1">'I'</span><span class="o">&gt;</span><span class="p">,</span>
+                                                    <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">DECRYPT</span><span class="p">:</span> <span class="s1">'decrypt'</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">INITIALIZED</span><span class="p">:</span> <span class="s1">'I'</span><span class="o">&gt;</span><span class="p">},</span>
+                        <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">CHALLENGED</span><span class="p">:</span> <span class="s1">'C'</span><span class="o">&gt;</span><span class="p">:</span> <span class="p">{</span> <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">FINALIZE</span><span class="p">:</span> <span class="s1">'finalize'</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">STARTED</span><span class="p">:</span> <span class="s1">'S'</span><span class="o">&gt;</span><span class="p">,</span>
+                                                   <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">ENCRYPT</span><span class="p">:</span> <span class="s1">'encrypt'</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">CHALLENGED</span><span class="p">:</span> <span class="s1">'C'</span><span class="o">&gt;</span><span class="p">,</span>
+                                                   <span class="o">&lt;</span><span class="n">Action</span><span class="o">.</span><span class="n">DECRYPT</span><span class="p">:</span> <span class="s1">'decrypt'</span><span class="o">&gt;</span><span class="p">:</span> <span class="o">&lt;</span><span class="n">State</span><span class="o">.</span><span class="n">CHALLENGED</span><span class="p">:</span> <span class="s1">'C'</span><span class="o">&gt;</span><span class="p">}})</span>
 </pre></div>
 </div>
 </dd><figure class="align-center" id="id6">
@@ -1018,6 +1070,16 @@ This is specified within the <a class="reference internal" href="#toy_crypto.sec
 <p>This protocol also depends on a private member. See source if you need to
 make this work for something other than an <a class="reference internal" href="#toy_crypto.sec_games.Ind" title="toy_crypto.sec_games.Ind"><code class="xref py py-class docutils literal notranslate"><span class="pre">Ind</span></code></a>.
 Classes that implement this protocol must have the following methods / attributes:</p>
+<dl class="py method">
+<dt class="sig sig-object py" id="toy_crypto.sec_games.SupportsTTable.__annotate_func__">
+<span class="sig-name descname"><span class="pre">__annotate_func__</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#toy_crypto.sec_games.SupportsTTable.__annotate_func__" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="toy_crypto.sec_games.SupportsTTable.__annotations_cache__">
+<span class="sig-name descname"><span class="pre">__annotations_cache__</span></span><em class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">{'_state':</span> <span class="pre">&lt;enum</span> <span class="pre">'State'&gt;,</span> <span class="pre">'current_state':</span> <span class="pre">&lt;enum</span> <span class="pre">'State'&gt;,</span> <span class="pre">'t_table':</span> <span class="pre">&lt;class</span> <span class="pre">'toy_crypto.sec_games.TransitionTable'&gt;}</span></em><a class="headerlink" href="#toy_crypto.sec_games.SupportsTTable.__annotations_cache__" title="Link to this definition">#</a></dt>
+<dd></dd></dl>
+
 <dl class="py attribute">
 <dt class="sig sig-object py" id="toy_crypto.sec_games.SupportsTTable.current_state">
 <span class="sig-name descname"><span class="pre">current_state</span></span><em class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><a class="reference internal" href="#toy_crypto.sec_games.State" title="toy_crypto.sec_games.State"><code class="xref py py-class docutils literal notranslate"><span class="pre">State</span></code></a></em><a class="headerlink" href="#toy_crypto.sec_games.SupportsTTable.current_state" title="Link to this definition">#</a></dt>
@@ -1097,7 +1159,7 @@ rely on the Python garbage collector to free up memory.</p>
             
             
               
-                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
@@ -1107,8 +1169,8 @@ rely on the Python garbage collector to free up memory.</p>
     class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> On this page
   </div>
-  <nav class="bd-toc-nav page-toc" aria-labelledby="pst-page-navigation-heading-2">
-    <ul class="visible nav section-nav flex-column">
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#general-structure">General Structure</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#examples">Examples</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exceptions">Exceptions</a><ul class="nav section-nav flex-column">
@@ -1173,6 +1235,8 @@ rely on the Python garbage collector to free up memory.</p>
 </ul>
 </li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#toy_crypto.sec_games.SupportsTTable"><code class="docutils literal notranslate"><span class="pre">SupportsTTable</span></code></a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#toy_crypto.sec_games.SupportsTTable.__annotate_func__"><code class="docutils literal notranslate"><span class="pre">SupportsTTable.__annotate_func__()</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#toy_crypto.sec_games.SupportsTTable.__annotations_cache__"><code class="docutils literal notranslate"><span class="pre">SupportsTTable.__annotations_cache__</span></code></a></li>
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#toy_crypto.sec_games.SupportsTTable.current_state"><code class="docutils literal notranslate"><span class="pre">SupportsTTable.current_state</span></code></a></li>
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#toy_crypto.sec_games.SupportsTTable.t_table"><code class="docutils literal notranslate"><span class="pre">SupportsTTable.t_table</span></code></a></li>
 </ul>
@@ -1184,13 +1248,13 @@ rely on the Python garbage collector to free up memory.</p>
   </nav></div>
 
   <div class="sidebar-secondary-item">
-  <div role="note" aria-label="source link">
-    <h3>This Page</h3>
-    <ul class="this-page-menu">
-      <li><a href="../_sources/modules/games.rst.txt"
-            rel="nofollow">Show Source</a></li>
-    </ul>
-   </div></div>
+
+  <div class="tocsection sourcelink">
+    <a href="../_sources/modules/games.rst.txt">
+      <i class="fa-solid fa-file-lines"></i> Show Source
+    </a>
+  </div>
+</div>
 
 </div></div>
               
@@ -1205,8 +1269,8 @@ rely on the Python garbage collector to free up memory.</p>
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf"></script>
+  <script defer src="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -1217,7 +1281,7 @@ rely on the Python garbage collector to free up memory.</p>
 
   <p class="copyright">
     
-      © Copyright 2024–2025 Jeffrey Goldberg.
+      © Copyright 2024–2026 Jeffrey Goldberg.
       <br/>
     
   </p>
@@ -1227,7 +1291,6 @@ rely on the Python garbage collector to free up memory.</p>
 
   <p class="sphinx-version">
     Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 8.2.3.
-    <br/>
   </p>
 </div>
       
@@ -1240,7 +1303,7 @@ rely on the Python garbage collector to free up memory.</p>
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.16.1.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.24.0.
 </p></div>
       
     </div>

@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 
 
@@ -7,7 +6,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>toy_crypto.rsa &#8212; ToyCrypto 0.6.1 documentation</title>
+    <title>toy_crypto.rsa &#8212; ToyCrypto 0.6.2 documentation</title>
   
   
   
@@ -26,41 +25,49 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../_static/styles/theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
-<link href="../../_static/styles/pydata-sphinx-theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+  <link href="../../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="../../_static/sphinx_paramlinks.css" />
   
   <!-- So that users can add custom icons -->
-  <script src="../../_static/scripts/fontawesome.js?digest=8878045cc6db502f8baf"></script>
+  <script defer src="../../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf" />
-<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf" />
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
 
-    <script src="../../_static/documentation_options.js?v=2bd037f0"></script>
+    <script src="../../_static/documentation_options.js?v=1c28bd9a"></script>
     <script src="../../_static/doctools.js?v=9bcbadda"></script>
     <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = '_modules/toy_crypto/rsa';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="0.6.1" />
+  <meta name="docsearch:version" content="0.6.2" />
+  
+    
+    <script src="../../_static/searchtools.js"></script>
+    <script src="../../_static/language_data.js"></script>
+    <script src="../../searchindex.js"></script>
+  
   </head>
-  
-  
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
-
+  <body data-default-mode="">
   
   
   <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
     <i class="fa-solid fa-arrow-up"></i>Back to top</button>
-
+  
+  
+  
   
   <dialog id="pst-search-dialog">
     
@@ -86,9 +93,9 @@
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -108,7 +115,7 @@
   
   
   
-    <p class="title logo__title">ToyCrypto (0.6.1)</p>
+    <p class="title logo__title">ToyCrypto (0.6.2)</p>
   
 </a></div>
     
@@ -138,7 +145,7 @@
 
 <li class="nav-item ">
   <a class="nav-link nav-internal" href="../../modules/index.html">
-    The modules
+    Modules
   </a>
 </li>
 
@@ -160,7 +167,7 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -170,11 +177,18 @@
       
         <div class="navbar-item">
 
-<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
-  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
-  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
-  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
-</button></div>
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
       
         <div class="navbar-item"><ul class="navbar-icon-links"
     aria-label="Icon Links">
@@ -198,8 +212,7 @@
           
           
           
-          <a href="https://github.com/jpgoldberg/toy-crypto-math" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i>
-            <span class="sr-only">GitHub</span></a>
+          <a href="https://github.com/jpgoldberg/toy-crypto-math" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
         </li>
 </ul></div>
       
@@ -210,7 +223,7 @@
   
     <div class="navbar-persistent--mobile">
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -231,7 +244,7 @@
       
         
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
         
 
@@ -263,7 +276,7 @@
 
 <li class="nav-item ">
   <a class="nav-link nav-internal" href="../../modules/index.html">
-    The modules
+    Modules
   </a>
 </li>
 
@@ -286,11 +299,18 @@
         
           <div class="navbar-item">
 
-<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
-  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
-  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
-  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
-</button></div>
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
         
           <div class="navbar-item"><ul class="navbar-icon-links"
     aria-label="Icon Links">
@@ -314,8 +334,7 @@
           
           
           
-          <a href="https://github.com/jpgoldberg/toy-crypto-math" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i>
-            <span class="sr-only">GitHub</span></a>
+          <a href="https://github.com/jpgoldberg/toy-crypto-math" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
         </li>
 </ul></div>
         
@@ -368,7 +387,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-home"></i>
+        <i class="fa-solid fa-house"></i>
       </a>
     </li>
     
@@ -392,95 +411,106 @@
                 <article class="bd-article">
                   
   <h1>Source code for toy_crypto.rsa</h1><div class="highlight"><pre>
-<span></span><span class="kn">from</span><span class="w"> </span><span class="nn">dataclasses</span><span class="w"> </span><span class="kn">import</span> <span class="n">dataclass</span>
-<span class="kn">import</span><span class="w"> </span><span class="nn">hashlib</span>
-<span class="kn">from</span><span class="w"> </span><span class="nn">hmac</span><span class="w"> </span><span class="kn">import</span> <span class="n">compare_digest</span>
+<span></span><span class="kn">import</span><span class="w"> </span><span class="nn">hashlib</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">logging</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">math</span>
-<span class="kn">from</span><span class="w"> </span><span class="nn">math</span><span class="w"> </span><span class="kn">import</span> <span class="n">lcm</span><span class="p">,</span> <span class="n">gcd</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">secrets</span>
-<span class="kn">from</span><span class="w"> </span><span class="nn">typing</span><span class="w"> </span><span class="kn">import</span> <span class="n">Callable</span><span class="p">,</span> <span class="n">TypeAlias</span>
-<span class="kn">from</span><span class="w"> </span><span class="nn">toy_crypto</span><span class="w"> </span><span class="kn">import</span> <span class="n">utils</span>
-<span class="kn">from</span><span class="w"> </span><span class="nn">toy_crypto.nt</span><span class="w"> </span><span class="kn">import</span> <span class="n">modinv</span><span class="p">,</span> <span class="n">probably_prime</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">collections.abc</span><span class="w"> </span><span class="kn">import</span> <span class="n">Callable</span><span class="p">,</span> <span class="n">Mapping</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">dataclasses</span><span class="w"> </span><span class="kn">import</span> <span class="n">dataclass</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">hmac</span><span class="w"> </span><span class="kn">import</span> <span class="n">compare_digest</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">math</span><span class="w"> </span><span class="kn">import</span> <span class="n">gcd</span><span class="p">,</span> <span class="n">lcm</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">typing</span><span class="w"> </span><span class="kn">import</span> <span class="n">Final</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">.</span><span class="w"> </span><span class="kn">import</span> <span class="n">utils</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">.nt</span><span class="w"> </span><span class="kn">import</span> <span class="n">modinv</span><span class="p">,</span> <span class="n">probably_prime</span>
+
+<span class="n">logger</span> <span class="o">=</span> <span class="n">logging</span><span class="o">.</span><span class="n">getLogger</span><span class="p">(</span><span class="vm">__name__</span><span class="p">)</span>
 
 <span class="n">_DEFAULT_E</span> <span class="o">=</span> <span class="mi">65537</span>
 
+<span class="n">MIN_STD_KEYSIZE</span><span class="p">:</span> <span class="n">Final</span><span class="p">[</span><span class="nb">int</span><span class="p">]</span> <span class="o">=</span> <span class="mi">2048</span>
+<span class="sd">"""</span>
+<span class="sd">Minimum standard keysize in bits</span>
+
+<span class="sd">We allow smaller keys, but will issue warnings</span>
+<span class="sd">when those are created.</span>
+<span class="sd">"""</span>
+
 
 <span class="k">def</span><span class="w"> </span><span class="nf">default_e</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">int</span><span class="p">:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Returns the default public exponent, 65537&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""Returns the default public exponent, 65537"""</span>
     <span class="k">return</span> <span class="n">_DEFAULT_E</span>
 
 
 <span class="k">class</span><span class="w"> </span><span class="nc">DecryptionError</span><span class="p">(</span><span class="ne">Exception</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    For secure implementations it is important to not</span>
 <span class="sd">    report why a decryption failed.</span>
 
 <span class="sd">    See :meth:`Oaep.allow_unsafe_messages` to enable</span>
 <span class="sd">    reasons why decryption fails.</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
 
 
-<span class="n">HashFunc</span><span class="p">:</span> <span class="n">TypeAlias</span> <span class="o">=</span> <span class="n">Callable</span><span class="p">[</span>
+<span class="nb">type</span> <span class="n">HashFunc</span> <span class="o">=</span> <span class="n">Callable</span><span class="p">[</span>
     <span class="p">[</span><span class="nb">bytes</span><span class="p">],</span>
     <span class="n">hashlib</span><span class="o">.</span><span class="n">_hashlib</span><span class="o">.</span><span class="n">HASH</span><span class="p">,</span>  <span class="c1"># type: ignore[name-defined,attr-defined]</span>
 <span class="p">]</span>
-<span class="sd">&quot;&quot;&quot;Type for hashlib style hash function.</span>
+<span class="sd">"""Type for hashlib style hash function.</span>
 
 <span class="sd">.. caution::</span>
 
 <span class="sd">    This depends on undocumented features of hashlib,</span>
 <span class="sd">    and so may break at any time in the future.</span>
-<span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">"""</span>
 
-<span class="n">MgfFunc</span><span class="p">:</span> <span class="n">TypeAlias</span> <span class="o">=</span> <span class="n">Callable</span><span class="p">[[</span><span class="nb">bytes</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">str</span><span class="p">],</span> <span class="nb">bytes</span><span class="p">]</span>
-<span class="sd">&quot;&quot;&quot;Type for RFC8017 Mask Generation Function.&quot;&quot;&quot;</span>
+<span class="nb">type</span> <span class="n">MgfFunc</span> <span class="o">=</span> <span class="n">Callable</span><span class="p">[[</span><span class="nb">bytes</span><span class="p">,</span> <span class="nb">int</span><span class="p">,</span> <span class="nb">str</span><span class="p">],</span> <span class="nb">bytes</span><span class="p">]</span>
+<span class="sd">"""Type for RFC8017 Mask Generation Function."""</span>
 
 
 <div class="viewcode-block" id="Oaep">
 <a class="viewcode-back" href="../../modules/rsa/oaep.html#toy_crypto.rsa.Oaep">[docs]</a>
 <span class="k">class</span><span class="w"> </span><span class="nc">Oaep</span><span class="p">:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Tools and data for OAEP.</span>
 
 <span class="sd">    Although this attempts to follow :rfc:`8017` in many</span>
 <span class="sd">    respects, this is not designed to be interoperable</span>
 <span class="sd">    with compliant keys and ciphertext.</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
 
-    <span class="n">_unsafe_messages</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">&quot;forbid&quot;</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Anything other than &quot;allow&quot; will keep DecryptionError messages safe.&quot;&quot;&quot;</span>
+    <span class="n">_unsafe_messages</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"forbid"</span>
+<span class="w">    </span><span class="sd">"""Anything other than "allow" will keep DecryptionError messages safe."""</span>
 
 <div class="viewcode-block" id="Oaep.allow_unsafe_messages">
 <a class="viewcode-back" href="../../modules/rsa/oaep.html#toy_crypto.rsa.Oaep.allow_unsafe_messages">[docs]</a>
     <span class="nd">@classmethod</span>
     <span class="k">def</span><span class="w"> </span><span class="nf">allow_unsafe_messages</span><span class="p">(</span><span class="bp">cls</span><span class="p">,</span> <span class="n">allow</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Allow (or disallow) verbose DecryptionError messages.&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""Allow (or disallow) verbose DecryptionError messages."""</span>
 
-        <span class="bp">cls</span><span class="o">.</span><span class="n">_unsafe_messages</span> <span class="o">=</span> <span class="s2">&quot;allow&quot;</span> <span class="k">if</span> <span class="n">allow</span> <span class="k">else</span> <span class="s2">&quot;forbid&quot;</span></div>
+        <span class="bp">cls</span><span class="o">.</span><span class="n">_unsafe_messages</span> <span class="o">=</span> <span class="s2">"allow"</span> <span class="k">if</span> <span class="n">allow</span> <span class="k">else</span> <span class="s2">"forbid"</span></div>
 
 
 <div class="viewcode-block" id="Oaep.are_unsafe_messages_allowed">
 <a class="viewcode-back" href="../../modules/rsa/oaep.html#toy_crypto.rsa.Oaep.are_unsafe_messages_allowed">[docs]</a>
     <span class="nd">@classmethod</span>
     <span class="k">def</span><span class="w"> </span><span class="nf">are_unsafe_messages_allowed</span><span class="p">(</span><span class="bp">cls</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Does what it says on the tin.&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""Does what it says on the tin."""</span>
 
-        <span class="k">if</span> <span class="bp">cls</span><span class="o">.</span><span class="n">_unsafe_messages</span> <span class="o">==</span> <span class="s2">&quot;allow&quot;</span><span class="p">:</span>
-            <span class="k">return</span> <span class="kc">True</span>
-        <span class="k">return</span> <span class="kc">False</span></div>
+        <span class="k">return</span> <span class="bp">cls</span><span class="o">.</span><span class="n">_unsafe_messages</span> <span class="o">==</span> <span class="s2">"allow"</span></div>
 
 
     <span class="nd">@classmethod</span>
     <span class="k">def</span><span class="w"> </span><span class="nf">_unsafe_msg</span><span class="p">(</span><span class="bp">cls</span><span class="p">,</span> <span class="n">message</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
-        <span class="k">if</span> <span class="bp">cls</span><span class="o">.</span><span class="n">_unsafe_messages</span> <span class="o">==</span> <span class="s2">&quot;allow&quot;</span><span class="p">:</span>
+        <span class="k">if</span> <span class="bp">cls</span><span class="o">.</span><span class="n">_unsafe_messages</span> <span class="o">==</span> <span class="s2">"allow"</span><span class="p">:</span>
             <span class="k">return</span> <span class="n">message</span>
-        <span class="k">return</span> <span class="s2">&quot;Not telling, nohow!&quot;</span>
+        <span class="k">return</span> <span class="s2">"Not telling, nohow!"</span>
 
 <div class="viewcode-block" id="Oaep.HashInfo">
 <a class="viewcode-back" href="../../modules/rsa/oaep.html#toy_crypto.rsa.Oaep.HashInfo">[docs]</a>
     <span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">kw_only</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
     <span class="k">class</span><span class="w"> </span><span class="nc">HashInfo</span><span class="p">:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Information about hash function</span>
+<span class="w">        </span><span class="sd">"""Information about hash function</span>
 
 <span class="sd">        :param hashlib_name: Name as known by hashlib</span>
 <span class="sd">        :param function: The callable function</span>
@@ -490,7 +520,7 @@
 <span class="sd">        Note that names and identifiers here do not</span>
 <span class="sd">        conform to RFCs. These are not mean to be interoperable</span>
 <span class="sd">        with anything out in the world.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
 
         <span class="c1">#: Name as known by hashlib</span>
         <span class="n">hashlib_name</span><span class="p">:</span> <span class="nb">str</span>
@@ -503,14 +533,14 @@
 <a class="viewcode-back" href="../../modules/rsa/oaep.html#toy_crypto.rsa.Oaep.MgfInfo">[docs]</a>
     <span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">kw_only</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
     <span class="k">class</span><span class="w"> </span><span class="nc">MgfInfo</span><span class="p">:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Information about Mask Generation function.</span>
+<span class="w">        </span><span class="sd">"""Information about Mask Generation function.</span>
 
 <span class="sd">        :param algorithm: Name of the algorithm.</span>
 <span class="sd">        :param hashAlgorithm: Key in :data:`KNOWN_HASHES`.</span>
 <span class="sd">        :param function: A Callable mask generation function</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
 
-        <span class="n">algorithm</span><span class="p">:</span> <span class="nb">str</span>  <span class="c1"># eg &quot;id-mfg1&quot;</span>
+        <span class="n">algorithm</span><span class="p">:</span> <span class="nb">str</span>  <span class="c1"># eg "id-mfg1"</span>
         <span class="n">hashAlgorithm</span><span class="p">:</span> <span class="nb">str</span>  <span class="c1"># Key in KNOWN_HASHES</span>
         <span class="n">function</span><span class="p">:</span> <span class="n">MgfFunc</span></div>
 
@@ -523,7 +553,7 @@
         <span class="n">length</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span>  <span class="c1"># Output length</span>
         <span class="n">hash_id</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span>  <span class="c1"># key for KNOWN_HASHES</span>
     <span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span><span class="p">:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Mask generation function.</span>
+<span class="w">        </span><span class="sd">"""Mask generation function.</span>
 
 <span class="sd">        Generates a unique mask of length **length** as described in</span>
 <span class="sd">        :rfc:`appendix B.2.1 &lt;8017#appendix-B.2.1&gt;` of :rfc:`8017`.</span>
@@ -534,9 +564,9 @@
 
 <span class="sd">        :raises ValueError: if **length** :math:`&gt; 2^{32}` bytes.</span>
 <span class="sd">        :raises ValueError: if **hash_id** is unknown.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
 
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""</span>
 <span class="sd">        I am using Pythonic variable naming instead of what is in the RFC</span>
 
 <span class="sd">        RFC Name | My name | Description                        | Type</span>
@@ -548,22 +578,22 @@
 <span class="sd">        C       | counter   | Counter, four octets              | bytes</span>
 <span class="sd">                | hash_id   | ID of hash function               | str</span>
 <span class="sd">        Hash    | hasher    | CS hash function                  | HashFunc</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
 
         <span class="k">if</span> <span class="n">length</span> <span class="o">&gt;</span> <span class="mi">1</span> <span class="o">&lt;&lt;</span> <span class="mi">32</span><span class="p">:</span>
-            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;mask too long&quot;</span><span class="p">)</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"mask too long"</span><span class="p">)</span>
 
         <span class="k">try</span><span class="p">:</span>
             <span class="nb">hash</span> <span class="o">=</span> <span class="n">Oaep</span><span class="o">.</span><span class="n">KNOWN_HASHES</span><span class="p">[</span><span class="n">hash_id</span><span class="p">]</span>
         <span class="k">except</span> <span class="ne">KeyError</span><span class="p">:</span>
-            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Unsupported hash function: &quot;</span><span class="si">{</span><span class="n">hash_id</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Unsupported hash function: "</span><span class="si">{</span><span class="n">hash_id</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
 
         <span class="n">digest_size</span> <span class="o">=</span> <span class="nb">hash</span><span class="o">.</span><span class="n">digest_size</span>
         <span class="n">hasher</span> <span class="o">=</span> <span class="nb">hash</span><span class="o">.</span><span class="n">function</span>
 
         <span class="n">t</span> <span class="o">=</span> <span class="nb">bytearray</span><span class="p">()</span>
 
-        <span class="c1"># &quot;For counter from 0 to \ceil (maskLen / hLen) - 1, ...&quot;</span>
+        <span class="c1"># "For counter from 0 to \ceil (maskLen / hLen) - 1, ..."</span>
         <span class="c1"># range is not inclusive at high end. So we need to add one</span>
         <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">math</span><span class="o">.</span><span class="n">ceil</span><span class="p">(</span><span class="n">length</span> <span class="o">/</span> <span class="n">digest_size</span><span class="p">)</span> <span class="o">-</span> <span class="mi">1</span> <span class="o">+</span> <span class="mi">1</span><span class="p">):</span>
             <span class="n">counter</span> <span class="o">=</span> <span class="n">Oaep</span><span class="o">.</span><span class="n">i2osp</span><span class="p">(</span><span class="n">c</span><span class="p">,</span> <span class="mi">4</span><span class="p">)</span>
@@ -576,38 +606,38 @@
         <span class="k">return</span> <span class="n">mask</span></div>
 
 
-    <span class="n">KNOWN_HASHES</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">HashInfo</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span>
-        <span class="s2">&quot;sha256&quot;</span><span class="p">:</span> <span class="n">HashInfo</span><span class="p">(</span>
-            <span class="n">hashlib_name</span><span class="o">=</span><span class="s2">&quot;sha256&quot;</span><span class="p">,</span>
+    <span class="n">KNOWN_HASHES</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">HashInfo</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span>
+        <span class="s2">"sha256"</span><span class="p">:</span> <span class="n">HashInfo</span><span class="p">(</span>
+            <span class="n">hashlib_name</span><span class="o">=</span><span class="s2">"sha256"</span><span class="p">,</span>
             <span class="n">function</span><span class="o">=</span><span class="n">hashlib</span><span class="o">.</span><span class="n">sha256</span><span class="p">,</span>
             <span class="n">digest_size</span><span class="o">=</span><span class="mi">32</span><span class="p">,</span>
             <span class="n">input_limit</span><span class="o">=</span><span class="mi">1</span> <span class="o">&lt;&lt;</span> <span class="mi">61</span> <span class="o">-</span> <span class="mi">1</span><span class="p">,</span>
         <span class="p">),</span>
         <span class="c1"># We need sha1 because that is what test vectors exist for</span>
-        <span class="s2">&quot;sha1&quot;</span><span class="p">:</span> <span class="n">HashInfo</span><span class="p">(</span>
-            <span class="n">hashlib_name</span><span class="o">=</span><span class="s2">&quot;sha1&quot;</span><span class="p">,</span>
+        <span class="s2">"sha1"</span><span class="p">:</span> <span class="n">HashInfo</span><span class="p">(</span>
+            <span class="n">hashlib_name</span><span class="o">=</span><span class="s2">"sha1"</span><span class="p">,</span>
             <span class="n">function</span><span class="o">=</span><span class="n">hashlib</span><span class="o">.</span><span class="n">sha1</span><span class="p">,</span>
             <span class="n">digest_size</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span>
             <span class="n">input_limit</span><span class="o">=</span><span class="mi">1</span> <span class="o">&lt;&lt;</span> <span class="mi">64</span> <span class="o">-</span> <span class="mi">1</span><span class="p">,</span>
         <span class="p">),</span>
     <span class="p">}</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Hashes known for OAEP. keys will be hashlib names.&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""Hashes known for OAEP. keys will be hashlib names."""</span>
 
-    <span class="n">KNOWN_MGFS</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">MgfInfo</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span>
-        <span class="s2">&quot;mgf1SHA256&quot;</span><span class="p">:</span> <span class="n">MgfInfo</span><span class="p">(</span>
-            <span class="n">algorithm</span><span class="o">=</span><span class="s2">&quot;id_mgf1&quot;</span><span class="p">,</span> <span class="n">hashAlgorithm</span><span class="o">=</span><span class="s2">&quot;sha256&quot;</span><span class="p">,</span> <span class="n">function</span><span class="o">=</span><span class="n">mgf1</span>
+    <span class="n">KNOWN_MGFS</span><span class="p">:</span> <span class="n">Mapping</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">MgfInfo</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span>
+        <span class="s2">"mgf1SHA256"</span><span class="p">:</span> <span class="n">MgfInfo</span><span class="p">(</span>
+            <span class="n">algorithm</span><span class="o">=</span><span class="s2">"id_mgf1"</span><span class="p">,</span> <span class="n">hashAlgorithm</span><span class="o">=</span><span class="s2">"sha256"</span><span class="p">,</span> <span class="n">function</span><span class="o">=</span><span class="n">mgf1</span>
         <span class="p">),</span>
-        <span class="s2">&quot;mgf1SHA1&quot;</span><span class="p">:</span> <span class="n">MgfInfo</span><span class="p">(</span>
-            <span class="n">algorithm</span><span class="o">=</span><span class="s2">&quot;id_mgf1&quot;</span><span class="p">,</span> <span class="n">hashAlgorithm</span><span class="o">=</span><span class="s2">&quot;sha1&quot;</span><span class="p">,</span> <span class="n">function</span><span class="o">=</span><span class="n">mgf1</span>
+        <span class="s2">"mgf1SHA1"</span><span class="p">:</span> <span class="n">MgfInfo</span><span class="p">(</span>
+            <span class="n">algorithm</span><span class="o">=</span><span class="s2">"id_mgf1"</span><span class="p">,</span> <span class="n">hashAlgorithm</span><span class="o">=</span><span class="s2">"sha1"</span><span class="p">,</span> <span class="n">function</span><span class="o">=</span><span class="n">mgf1</span>
         <span class="p">),</span>
     <span class="p">}</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Known Mask Generation Functions.&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""Known Mask Generation Functions."""</span>
 
 <div class="viewcode-block" id="Oaep.i2osp">
 <a class="viewcode-back" href="../../modules/rsa/oaep.html#toy_crypto.rsa.Oaep.i2osp">[docs]</a>
     <span class="nd">@staticmethod</span>
     <span class="k">def</span><span class="w"> </span><span class="nf">i2osp</span><span class="p">(</span><span class="n">n</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">length</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span><span class="p">:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Integer to an octet string of length length.</span>
+<span class="w">        </span><span class="sd">"""Integer to an octet string of length length.</span>
 
 <span class="sd">        Implements function from :rfc:`RFC 8017 §4.1 &lt;8017#section-4.1&gt;`.</span>
 
@@ -624,22 +654,22 @@
 
 
 <span class="sd">        All operations big-endian.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
 
         <span class="k">if</span> <span class="n">n</span> <span class="o">&lt;</span> <span class="mi">0</span><span class="p">:</span>
-            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;Number cannot be negative&quot;</span><span class="p">)</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"Number cannot be negative"</span><span class="p">)</span>
 
         <span class="k">if</span> <span class="p">(</span><span class="n">n</span><span class="o">.</span><span class="n">bit_length</span><span class="p">()</span> <span class="o">+</span> <span class="mi">7</span><span class="p">)</span> <span class="o">//</span> <span class="mi">8</span> <span class="o">&gt;</span> <span class="n">length</span><span class="p">:</span>
-            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;input is too large for the given length&quot;</span><span class="p">)</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"input is too large for the given length"</span><span class="p">)</span>
 
-        <span class="k">return</span> <span class="n">n</span><span class="o">.</span><span class="n">to_bytes</span><span class="p">(</span><span class="n">length</span><span class="p">,</span> <span class="n">byteorder</span><span class="o">=</span><span class="s2">&quot;big&quot;</span><span class="p">,</span> <span class="n">signed</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span></div>
+        <span class="k">return</span> <span class="n">n</span><span class="o">.</span><span class="n">to_bytes</span><span class="p">(</span><span class="n">length</span><span class="p">,</span> <span class="n">byteorder</span><span class="o">=</span><span class="s2">"big"</span><span class="p">,</span> <span class="n">signed</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span></div>
 
 
 <div class="viewcode-block" id="Oaep.os2ip">
 <a class="viewcode-back" href="../../modules/rsa/oaep.html#toy_crypto.rsa.Oaep.os2ip">[docs]</a>
     <span class="nd">@staticmethod</span>
     <span class="k">def</span><span class="w"> </span><span class="nf">os2ip</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span><span class="p">:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;octet-stream to unsigned big-endian int.</span>
+<span class="w">        </span><span class="sd">"""octet-stream to unsigned big-endian int.</span>
 
 <span class="sd">         Implements function from :rfc:`RFC 8017 §4.2 &lt;8017#section-4.2&gt;`.</span>
 
@@ -650,9 +680,9 @@
 <span class="sd">        Returned is a non-negative integer.</span>
 
 <span class="sd">        All operations are big-endian.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
 
-        <span class="k">return</span> <span class="nb">int</span><span class="o">.</span><span class="n">from_bytes</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">byteorder</span><span class="o">=</span><span class="s2">&quot;big&quot;</span><span class="p">,</span> <span class="n">signed</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span></div>
+        <span class="k">return</span> <span class="nb">int</span><span class="o">.</span><span class="n">from_bytes</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">byteorder</span><span class="o">=</span><span class="s2">"big"</span><span class="p">,</span> <span class="n">signed</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span></div>
 </div>
 
 
@@ -661,40 +691,44 @@
 <a class="viewcode-back" href="../../modules/rsa/primitive.html#toy_crypto.rsa.PublicKey">[docs]</a>
 <span class="k">class</span><span class="w"> </span><span class="nc">PublicKey</span><span class="p">:</span>
     <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">modulus</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">public_exponent</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Public key from public values.&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""Public key from public values."""</span>
+        <span class="k">if</span> <span class="n">modulus</span><span class="o">.</span><span class="n">bit_length</span><span class="p">()</span> <span class="o">&lt;</span> <span class="n">MIN_STD_KEYSIZE</span><span class="p">:</span>
+            <span class="n">logger</span><span class="o">.</span><span class="n">warning</span><span class="p">(</span>
+                <span class="sa">f</span><span class="s2">"Keysize (</span><span class="si">{</span><span class="n">modulus</span><span class="o">.</span><span class="n">bit_length</span><span class="p">()</span><span class="si">}</span><span class="s2">) is smaller than required (</span><span class="si">{</span><span class="n">MIN_STD_KEYSIZE</span><span class="si">}</span><span class="s2">)"</span>
+            <span class="p">)</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">_N</span> <span class="o">=</span> <span class="n">modulus</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">_e</span> <span class="o">=</span> <span class="n">public_exponent</span>
 
     <span class="nd">@property</span>
     <span class="k">def</span><span class="w"> </span><span class="nf">N</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span><span class="p">:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Public modulus N.&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""Public modulus N."""</span>
         <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_N</span>
 
     <span class="nd">@property</span>
     <span class="k">def</span><span class="w"> </span><span class="nf">e</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span><span class="p">:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Public exponent e&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""Public exponent e"""</span>
         <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_e</span>
 
 <div class="viewcode-block" id="PublicKey.encrypt">
 <a class="viewcode-back" href="../../modules/rsa/primitive.html#toy_crypto.rsa.PublicKey.encrypt">[docs]</a>
     <span class="k">def</span><span class="w"> </span><span class="nf">encrypt</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">message</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span><span class="p">:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Primitive encryption with neither padding nor nonce.</span>
+<span class="w">        </span><span class="sd">"""Primitive encryption with neither padding nor nonce.</span>
 
 <span class="sd">        :raises ValueError: if message &lt; 0</span>
-<span class="sd">        :raises ValueError: if message isn&#39;t less than the public modulus</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        :raises ValueError: if message isn't less than the public modulus</span>
+<span class="sd">        """</span>
 
         <span class="k">if</span> <span class="n">message</span> <span class="o">&lt;</span> <span class="mi">0</span><span class="p">:</span>
-            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;Positive messages only&quot;</span><span class="p">)</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"Positive messages only"</span><span class="p">)</span>
 
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""</span>
 <span class="sd">        There is a reason for the explicit conversion to int in the</span>
 <span class="sd">        comparison below. If message was created as a member of a SageMath</span>
 <span class="sd">        finite group mod N, self._N would be converted to that before</span>
 <span class="sd">        comparison and self._N ≡ 0 (mod self._N).</span>
-<span class="sd">        &quot;&quot;&quot;</span>
-        <span class="k">if</span> <span class="ow">not</span> <span class="nb">int</span><span class="p">(</span><span class="n">message</span><span class="p">)</span> <span class="o">&lt;</span> <span class="bp">self</span><span class="o">.</span><span class="n">_N</span><span class="p">:</span>
-            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;Message too big&quot;</span><span class="p">)</span>
+<span class="sd">        """</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="nb">int</span><span class="p">(</span><span class="n">message</span><span class="p">)</span> <span class="o">&lt;</span> <span class="bp">self</span><span class="o">.</span><span class="n">_N</span><span class="p">:</span>  <span class="c1"># type: ignore[unnecessary-type-conversion]</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"Message too big"</span><span class="p">)</span>
 
         <span class="k">return</span> <span class="nb">pow</span><span class="p">(</span><span class="n">base</span><span class="o">=</span><span class="n">message</span><span class="p">,</span> <span class="n">exp</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_e</span><span class="p">,</span> <span class="n">mod</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">_N</span><span class="p">)</span></div>
 
@@ -704,12 +738,12 @@
     <span class="k">def</span><span class="w"> </span><span class="nf">oaep_encrypt</span><span class="p">(</span>
         <span class="bp">self</span><span class="p">,</span>
         <span class="n">message</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span>
-        <span class="n">label</span><span class="p">:</span> <span class="nb">bytes</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">&quot;&quot;</span><span class="p">,</span>
-        <span class="n">hash_id</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">&quot;sha256&quot;</span><span class="p">,</span>
-        <span class="n">mgf_id</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">&quot;mgf1SHA256&quot;</span><span class="p">,</span>
+        <span class="n">label</span><span class="p">:</span> <span class="nb">bytes</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">""</span><span class="p">,</span>
+        <span class="n">hash_id</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"sha256"</span><span class="p">,</span>
+        <span class="n">mgf_id</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"mgf1SHA256"</span><span class="p">,</span>
         <span class="n">_seed</span><span class="p">:</span> <span class="nb">bytes</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>  <span class="c1"># For testing only</span>
     <span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span><span class="p">:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""</span>
 <span class="sd">        RSA OAEP encryption.</span>
 
 <span class="sd">        :param message: The message to encrypt.</span>
@@ -725,31 +759,31 @@
 <span class="sd">            can accommodate.</span>
 
 <span class="sd">        :rfc:`8017#section-7.1.1`</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
 
         <span class="k">try</span><span class="p">:</span>
             <span class="n">h</span> <span class="o">=</span> <span class="n">Oaep</span><span class="o">.</span><span class="n">KNOWN_HASHES</span><span class="p">[</span><span class="n">hash_id</span><span class="p">]</span>
         <span class="k">except</span> <span class="ne">KeyError</span><span class="p">:</span>
-            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Unsupported hash: &quot;</span><span class="si">{</span><span class="n">hash_id</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Unsupported hash: "</span><span class="si">{</span><span class="n">hash_id</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
 
         <span class="k">try</span><span class="p">:</span>
             <span class="n">mgf</span> <span class="o">=</span> <span class="n">Oaep</span><span class="o">.</span><span class="n">KNOWN_MGFS</span><span class="p">[</span><span class="n">mgf_id</span><span class="p">]</span>
         <span class="k">except</span> <span class="ne">KeyError</span><span class="p">:</span>
             <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
-                <span class="sa">f</span><span class="s1">&#39;Unsupported mask generation function: &quot;</span><span class="si">{</span><span class="n">mgf_id</span><span class="si">}</span><span class="s1">&#39;</span>
+                <span class="sa">f</span><span class="s1">'Unsupported mask generation function: "</span><span class="si">{</span><span class="n">mgf_id</span><span class="si">}</span><span class="s1">'</span>
             <span class="p">)</span>
 
         <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">label</span><span class="p">)</span> <span class="o">&gt;</span> <span class="n">h</span><span class="o">.</span><span class="n">input_limit</span><span class="p">:</span>
-            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;label too long&quot;</span><span class="p">)</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"label too long"</span><span class="p">)</span>
 
         <span class="n">k</span> <span class="o">=</span> <span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">N</span><span class="o">.</span><span class="n">bit_length</span><span class="p">()</span> <span class="o">+</span> <span class="mi">7</span><span class="p">)</span> <span class="o">//</span> <span class="mi">8</span>  <span class="c1"># length of N in bytes</span>
 
-        <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">message</span><span class="p">)</span> <span class="o">&gt;</span> <span class="n">k</span> <span class="o">-</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">h</span><span class="o">.</span><span class="n">digest_size</span> <span class="o">-</span> <span class="mi">2</span><span class="p">:</span>
-            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;message too long&quot;</span><span class="p">)</span>
+        <span class="n">ps_length</span> <span class="o">=</span> <span class="n">k</span> <span class="o">-</span> <span class="nb">len</span><span class="p">(</span><span class="n">message</span><span class="p">)</span> <span class="o">-</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">h</span><span class="o">.</span><span class="n">digest_size</span> <span class="o">-</span> <span class="mi">2</span>
+        <span class="k">if</span> <span class="n">ps_length</span> <span class="o">&lt;</span> <span class="mi">2</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"key isn't big enough to handle this"</span><span class="p">)</span>
 
         <span class="n">lhash</span> <span class="o">=</span> <span class="n">h</span><span class="o">.</span><span class="n">function</span><span class="p">(</span><span class="n">label</span><span class="p">)</span><span class="o">.</span><span class="n">digest</span><span class="p">()</span>
 
-        <span class="n">ps_length</span> <span class="o">=</span> <span class="n">k</span> <span class="o">-</span> <span class="nb">len</span><span class="p">(</span><span class="n">message</span><span class="p">)</span> <span class="o">-</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">h</span><span class="o">.</span><span class="n">digest_size</span> <span class="o">-</span> <span class="mi">2</span>
         <span class="n">padding_string</span> <span class="o">=</span> <span class="nb">bytes</span><span class="p">(</span><span class="n">ps_length</span><span class="p">)</span>
 
         <span class="n">data_block</span> <span class="o">=</span> <span class="n">lhash</span> <span class="o">+</span> <span class="n">padding_string</span> <span class="o">+</span> <span class="nb">bytes</span><span class="p">([</span><span class="mh">0x01</span><span class="p">])</span> <span class="o">+</span> <span class="n">message</span>
@@ -774,10 +808,10 @@
 
 
     <span class="k">def</span><span class="w"> </span><span class="fm">__eq__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">other</span><span class="p">:</span> <span class="nb">object</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;True when each has the same modulus and public exponent.</span>
+<span class="w">        </span><span class="sd">"""True when each has the same modulus and public exponent.</span>
 
 <span class="sd">        When comparing to a PrivateKey, this compares only the public parts.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">other</span><span class="p">,</span> <span class="n">PublicKey</span><span class="p">):</span>
             <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">e</span> <span class="o">==</span> <span class="n">other</span><span class="o">.</span><span class="n">e</span> <span class="ow">and</span> <span class="bp">self</span><span class="o">.</span><span class="n">N</span> <span class="o">==</span> <span class="n">other</span><span class="o">.</span><span class="n">N</span>
 
@@ -789,7 +823,7 @@
 <a class="viewcode-back" href="../../modules/rsa/primitive.html#toy_crypto.rsa.PrivateKey">[docs]</a>
 <span class="k">class</span><span class="w"> </span><span class="nc">PrivateKey</span><span class="p">:</span>
     <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">p</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">q</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">pub_exponent</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">_DEFAULT_E</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;RSA private key from primes p and q.</span>
+<span class="w">        </span><span class="sd">"""RSA private key from primes p and q.</span>
 
 <span class="sd">        This does not perform any sanity checks on p and q.</span>
 <span class="sd">        It is your responsibility to ensure that they are suitable primes.</span>
@@ -797,13 +831,17 @@
 
 <span class="sd">        :raises ValueError:</span>
 <span class="sd">            if :math:`\\gcd(e, \\mathop{\\mathrm{lcm}}(p - 1, q - 1)) \\neq 1`.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
 
         <span class="bp">self</span><span class="o">.</span><span class="n">_p</span> <span class="o">=</span> <span class="n">p</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">_q</span> <span class="o">=</span> <span class="n">q</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">_e</span> <span class="o">=</span> <span class="n">pub_exponent</span>
 
         <span class="bp">self</span><span class="o">.</span><span class="n">_N</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_p</span> <span class="o">*</span> <span class="bp">self</span><span class="o">.</span><span class="n">_q</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">_N</span><span class="o">.</span><span class="n">bit_length</span><span class="p">()</span> <span class="o">&lt;</span> <span class="n">MIN_STD_KEYSIZE</span><span class="p">:</span>
+            <span class="n">logger</span><span class="o">.</span><span class="n">warning</span><span class="p">(</span>
+                <span class="sa">f</span><span class="s2">"Keysize (</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_N</span><span class="o">.</span><span class="n">bit_length</span><span class="p">()</span><span class="si">}</span><span class="s2">) is smaller than required (</span><span class="si">{</span><span class="n">MIN_STD_KEYSIZE</span><span class="si">}</span><span class="s2">)"</span>
+            <span class="p">)</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">_pubkey</span> <span class="o">=</span> <span class="n">PublicKey</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_N</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">_e</span><span class="p">)</span>
 
         <span class="bp">self</span><span class="o">.</span><span class="n">_dP</span> <span class="o">=</span> <span class="n">modinv</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_e</span><span class="p">,</span> <span class="n">p</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span>
@@ -813,31 +851,31 @@
         <span class="k">try</span><span class="p">:</span>
             <span class="bp">self</span><span class="o">.</span><span class="n">_d</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_compute_d</span><span class="p">()</span>
         <span class="k">except</span> <span class="ne">ValueError</span><span class="p">:</span>
-            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;p, q, and e are incompatible with each other &quot;</span><span class="p">)</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"p, q, and e are incompatible with each other "</span><span class="p">)</span>
 
     <span class="nd">@property</span>
     <span class="k">def</span><span class="w"> </span><span class="nf">pub_key</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">PublicKey</span><span class="p">:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;The public key corresponding to self.</span>
+<span class="w">        </span><span class="sd">"""The public key corresponding to self.</span>
 
 <span class="sd">        The public key does not contain any secrets.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
 
         <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_pubkey</span>
 
     <span class="nd">@property</span>
     <span class="k">def</span><span class="w"> </span><span class="nf">e</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span><span class="p">:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Public exponent.&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""Public exponent."""</span>
         <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_e</span>
 
     <span class="k">def</span><span class="w"> </span><span class="fm">__eq__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">other</span><span class="p">:</span> <span class="nb">object</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;True iff keys are mathematically equivalent</span>
+<span class="w">        </span><span class="sd">"""True iff keys are mathematically equivalent</span>
 
 <span class="sd">        Private keys with internal differences can behave identically</span>
 <span class="sd">        with respect to input and output. This comparison will return</span>
 <span class="sd">        True when they are equivalent in this respect.</span>
 
 <span class="sd">        When compared to a PublicKey, this compares only the public part.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">other</span><span class="p">,</span> <span class="n">PrivateKey</span><span class="p">):</span>
             <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">pub_key</span> <span class="o">==</span> <span class="n">other</span><span class="o">.</span><span class="n">pub_key</span>
 
@@ -851,20 +889,20 @@
         <span class="k">try</span><span class="p">:</span>
             <span class="k">return</span> <span class="n">modinv</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">e</span><span class="p">,</span> <span class="n">λ</span><span class="p">)</span>
         <span class="k">except</span> <span class="ne">ValueError</span><span class="p">:</span>
-            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;Inverse of e mod λ does not exist&quot;</span><span class="p">)</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"Inverse of e mod λ does not exist"</span><span class="p">)</span>
 
 <div class="viewcode-block" id="PrivateKey.decrypt">
 <a class="viewcode-back" href="../../modules/rsa/primitive.html#toy_crypto.rsa.PrivateKey.decrypt">[docs]</a>
     <span class="k">def</span><span class="w"> </span><span class="nf">decrypt</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">ciphertext</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span><span class="p">:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Primitive decryption.</span>
+<span class="w">        </span><span class="sd">"""Primitive decryption.</span>
 
 <span class="sd">        :param ciphertext: Ciphertext as :py:class:`int`</span>
 <span class="sd">        :raises ValueError: if **ciphertext** is out of range for this key.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
-        <span class="n">ciphertext</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">ciphertext</span><span class="p">)</span>  <span class="c1"># See comment in PublicKey.encrypt()</span>
+<span class="sd">        """</span>
+        <span class="n">ciphertext</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">ciphertext</span><span class="p">)</span>  <span class="c1"># type: ignore[unnecessary-type-conversion]</span>
 
         <span class="k">if</span> <span class="n">ciphertext</span> <span class="o">&lt;</span> <span class="mi">1</span> <span class="ow">or</span> <span class="n">ciphertext</span> <span class="o">&gt;=</span> <span class="bp">self</span><span class="o">.</span><span class="n">pub_key</span><span class="o">.</span><span class="n">N</span><span class="p">:</span>
-            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;ciphertext is out of range&quot;</span><span class="p">)</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"ciphertext is out of range"</span><span class="p">)</span>
 
         <span class="c1"># m =  pow(base=ciphertext, exp=self._d, mod=self._N)</span>
         <span class="c1"># but we will use the CRT</span>
@@ -885,11 +923,11 @@
     <span class="k">def</span><span class="w"> </span><span class="nf">oaep_decrypt</span><span class="p">(</span>
         <span class="bp">self</span><span class="p">,</span>
         <span class="n">ciphertext</span><span class="p">:</span> <span class="nb">bytes</span><span class="p">,</span>
-        <span class="n">label</span><span class="p">:</span> <span class="nb">bytes</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">&quot;&quot;</span><span class="p">,</span>
-        <span class="n">hash_id</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">&quot;sha256&quot;</span><span class="p">,</span>
-        <span class="n">mgf_id</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">&quot;mgf1SHA256&quot;</span><span class="p">,</span>
+        <span class="n">label</span><span class="p">:</span> <span class="nb">bytes</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">""</span><span class="p">,</span>
+        <span class="n">hash_id</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"sha256"</span><span class="p">,</span>
+        <span class="n">mgf_id</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"mgf1SHA256"</span><span class="p">,</span>
     <span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bytes</span><span class="p">:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""</span>
 <span class="sd">        RSA OAEP decryption.</span>
 
 <span class="sd">        :param ciphertext: The message to encrypt.</span>
@@ -902,17 +940,17 @@
 <span class="sd">            on various decryption errors.</span>
 <span class="sd">            If unsafe error reporting is enabled, details of</span>
 <span class="sd">            decryption errors will be provided.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="k">try</span><span class="p">:</span>
             <span class="n">h</span> <span class="o">=</span> <span class="n">Oaep</span><span class="o">.</span><span class="n">KNOWN_HASHES</span><span class="p">[</span><span class="n">hash_id</span><span class="p">]</span>
         <span class="k">except</span> <span class="ne">KeyError</span><span class="p">:</span>
-            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;Unsupported hash: &quot;</span><span class="si">{</span><span class="n">hash_id</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Unsupported hash: "</span><span class="si">{</span><span class="n">hash_id</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
 
         <span class="k">try</span><span class="p">:</span>
             <span class="n">mgf</span> <span class="o">=</span> <span class="n">Oaep</span><span class="o">.</span><span class="n">KNOWN_MGFS</span><span class="p">[</span><span class="n">mgf_id</span><span class="p">]</span>
         <span class="k">except</span> <span class="ne">KeyError</span><span class="p">:</span>
             <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
-                <span class="sa">f</span><span class="s1">&#39;Unsupported mask generation function: &quot;</span><span class="si">{</span><span class="n">mgf_id</span><span class="si">}</span><span class="s1">&#39;</span>
+                <span class="sa">f</span><span class="s1">'Unsupported mask generation function: "</span><span class="si">{</span><span class="n">mgf_id</span><span class="si">}</span><span class="s1">'</span>
             <span class="p">)</span>
         <span class="n">k</span> <span class="o">=</span> <span class="p">(</span>
             <span class="bp">self</span><span class="o">.</span><span class="n">pub_key</span><span class="o">.</span><span class="n">N</span><span class="o">.</span><span class="n">bit_length</span><span class="p">()</span> <span class="o">+</span> <span class="mi">7</span>
@@ -921,15 +959,15 @@
         <span class="c1"># checks in Step 1 involve no secrets</span>
         <span class="c1"># Step 1.a</span>
         <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">label</span><span class="p">)</span> <span class="o">&gt;</span> <span class="n">h</span><span class="o">.</span><span class="n">input_limit</span><span class="p">:</span>
-            <span class="k">raise</span> <span class="n">DecryptionError</span><span class="p">(</span><span class="n">Oaep</span><span class="o">.</span><span class="n">_unsafe_msg</span><span class="p">(</span><span class="s2">&quot;Label too long&quot;</span><span class="p">))</span>
+            <span class="k">raise</span> <span class="n">DecryptionError</span><span class="p">(</span><span class="n">Oaep</span><span class="o">.</span><span class="n">_unsafe_msg</span><span class="p">(</span><span class="s2">"Label too long"</span><span class="p">))</span>
 
         <span class="c1"># Step 1.b</span>
         <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">ciphertext</span><span class="p">)</span> <span class="o">!=</span> <span class="n">k</span><span class="p">:</span>
-            <span class="k">raise</span> <span class="n">DecryptionError</span><span class="p">(</span><span class="n">Oaep</span><span class="o">.</span><span class="n">_unsafe_msg</span><span class="p">(</span><span class="s2">&quot;Ciphertext is wrong size&quot;</span><span class="p">))</span>
+            <span class="k">raise</span> <span class="n">DecryptionError</span><span class="p">(</span><span class="n">Oaep</span><span class="o">.</span><span class="n">_unsafe_msg</span><span class="p">(</span><span class="s2">"Ciphertext is wrong size"</span><span class="p">))</span>
 
         <span class="c1"># Step 1.c</span>
         <span class="k">if</span> <span class="n">k</span> <span class="o">&lt;</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">h</span><span class="o">.</span><span class="n">digest_size</span> <span class="o">+</span> <span class="mi">2</span><span class="p">:</span>
-            <span class="k">raise</span> <span class="n">DecryptionError</span><span class="p">(</span><span class="n">Oaep</span><span class="o">.</span><span class="n">_unsafe_msg</span><span class="p">(</span><span class="s2">&quot;Modulus is way too short&quot;</span><span class="p">))</span>
+            <span class="k">raise</span> <span class="n">DecryptionError</span><span class="p">(</span><span class="n">Oaep</span><span class="o">.</span><span class="n">_unsafe_msg</span><span class="p">(</span><span class="s2">"Modulus is way too short"</span><span class="p">))</span>
 
         <span class="c1"># Step 2.a</span>
         <span class="n">c</span> <span class="o">=</span> <span class="n">Oaep</span><span class="o">.</span><span class="n">os2ip</span><span class="p">(</span><span class="n">ciphertext</span><span class="p">)</span>
@@ -937,9 +975,9 @@
         <span class="c1"># Step 2.b</span>
         <span class="k">try</span><span class="p">:</span>
             <span class="n">m</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">decrypt</span><span class="p">(</span><span class="n">c</span><span class="p">)</span>
-        <span class="k">except</span> <span class="ne">Exception</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+        <span class="k">except</span> <span class="ne">Exception</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>  <span class="c1"># noqa: BLE001</span>
             <span class="k">raise</span> <span class="n">DecryptionError</span><span class="p">(</span>
-                <span class="n">Oaep</span><span class="o">.</span><span class="n">_unsafe_msg</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Primitive decryption error: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+                <span class="n">Oaep</span><span class="o">.</span><span class="n">_unsafe_msg</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Primitive decryption error: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
             <span class="p">)</span>
 
         <span class="c1"># Step 2.c</span>
@@ -971,18 +1009,18 @@
         <span class="n">lhash_prime</span><span class="p">:</span> <span class="nb">bytes</span> <span class="o">=</span> <span class="n">data_block</span><span class="p">[:</span> <span class="n">h</span><span class="o">.</span><span class="n">digest_size</span><span class="p">]</span>
         <span class="n">remainder</span><span class="p">:</span> <span class="nb">bytes</span> <span class="o">=</span> <span class="n">data_block</span><span class="p">[</span><span class="n">h</span><span class="o">.</span><span class="n">digest_size</span> <span class="p">:]</span><span class="o">.</span><span class="n">lstrip</span><span class="p">(</span><span class="nb">bytes</span><span class="p">([</span><span class="mi">0</span><span class="p">]))</span>
         <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">remainder</span><span class="p">)</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
-            <span class="k">raise</span> <span class="n">DecryptionError</span><span class="p">(</span><span class="n">Oaep</span><span class="o">.</span><span class="n">_unsafe_msg</span><span class="p">(</span><span class="s2">&quot;Negative message space&quot;</span><span class="p">))</span>
+            <span class="k">raise</span> <span class="n">DecryptionError</span><span class="p">(</span><span class="n">Oaep</span><span class="o">.</span><span class="n">_unsafe_msg</span><span class="p">(</span><span class="s2">"Negative message space"</span><span class="p">))</span>
         <span class="n">one</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="n">remainder</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
         <span class="n">message</span><span class="p">:</span> <span class="nb">bytes</span> <span class="o">=</span> <span class="n">remainder</span><span class="p">[</span><span class="mi">1</span><span class="p">:]</span>
 
         <span class="c1"># Validation portion of Step 3.g</span>
         <span class="k">if</span> <span class="n">one</span> <span class="o">!=</span> <span class="mi">1</span><span class="p">:</span>
-            <span class="k">raise</span> <span class="n">DecryptionError</span><span class="p">(</span><span class="n">Oaep</span><span class="o">.</span><span class="n">_unsafe_msg</span><span class="p">(</span><span class="s2">&quot;Expected 0x01&quot;</span><span class="p">))</span>
+            <span class="k">raise</span> <span class="n">DecryptionError</span><span class="p">(</span><span class="n">Oaep</span><span class="o">.</span><span class="n">_unsafe_msg</span><span class="p">(</span><span class="s2">"Expected 0x01"</span><span class="p">))</span>
         <span class="k">if</span> <span class="ow">not</span> <span class="n">compare_digest</span><span class="p">(</span><span class="n">lhash</span><span class="p">,</span> <span class="n">lhash_prime</span><span class="p">):</span>
-            <span class="k">raise</span> <span class="n">DecryptionError</span><span class="p">(</span><span class="n">Oaep</span><span class="o">.</span><span class="n">_unsafe_msg</span><span class="p">(</span><span class="s2">&quot;Label mismatch&quot;</span><span class="p">))</span>
+            <span class="k">raise</span> <span class="n">DecryptionError</span><span class="p">(</span><span class="n">Oaep</span><span class="o">.</span><span class="n">_unsafe_msg</span><span class="p">(</span><span class="s2">"Label mismatch"</span><span class="p">))</span>
         <span class="k">if</span> <span class="n">y</span> <span class="o">!=</span> <span class="mi">0</span><span class="p">:</span>
             <span class="k">raise</span> <span class="n">DecryptionError</span><span class="p">(</span>
-                <span class="n">Oaep</span><span class="o">.</span><span class="n">_unsafe_msg</span><span class="p">(</span><span class="s2">&quot;Expected 0x00 leading byte&quot;</span><span class="p">)</span>
+                <span class="n">Oaep</span><span class="o">.</span><span class="n">_unsafe_msg</span><span class="p">(</span><span class="s2">"Expected 0x00 leading byte"</span><span class="p">)</span>
             <span class="p">)</span>
 
         <span class="k">return</span> <span class="n">message</span></div>
@@ -997,7 +1035,7 @@
     <span class="n">key_size</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">2048</span><span class="p">,</span>
     <span class="n">e</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">65537</span><span class="p">,</span>
 <span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">PublicKey</span><span class="p">,</span> <span class="n">PrivateKey</span><span class="p">]:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Generates private key.</span>
+<span class="w">    </span><span class="sd">"""Generates private key.</span>
 
 <span class="sd">    :param strength: Intended security parameter (in bits).</span>
 <span class="sd">    :param key_size: size in bits of desired modulus.</span>
@@ -1005,13 +1043,13 @@
 
 
 <span class="sd">    :raises ValueError:</span>
-<span class="sd">        if bit_size is even smaller that the small values allowed by this toy.</span>
+<span class="sd">        if bit_size is even smaller than the small values allowed by this toy.</span>
 <span class="sd">    :raises ValueError:</span>
-<span class="sd">        if bit_size doesn&#39;t correspond to an even number of bytes.</span>
+<span class="sd">        if bit_size doesn't correspond to an even number of bytes.</span>
 <span class="sd">        (This is not a requirement of standards, but is of this implementation.)</span>
 <span class="sd">    :raises ValueError: if e is out of range or is not odd.</span>
-<span class="sd">    :raises ValueError: if key_size doesn&#39;t provide target strength.</span>
-<span class="sd">    :raises Exception: if key that would be generated doesn&#39;t seem to work.</span>
+<span class="sd">    :raises ValueError: if key_size doesn't provide target strength.</span>
+<span class="sd">    :raises Exception: if key that would be generated doesn't seem to work.</span>
 <span class="sd">    :raises Exception: if prime generation fails.</span>
 
 <span class="sd">    .. warning::</span>
@@ -1021,7 +1059,7 @@
 <span class="sd">        implementation in lots of other respects, too.</span>
 
 <span class="sd">    Partially follows NIST SP 80056B, §6.3.1.</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
 
     <span class="c1"># Not going to mess with FIPS 186-5 C.1</span>
     <span class="c1"># So just set k = 5 to cover all reasonable cases.</span>
@@ -1033,32 +1071,32 @@
 
     <span class="k">if</span> <span class="n">strength</span> <span class="o">&gt;</span> <span class="n">estimate_strength</span><span class="p">(</span><span class="n">key_size</span><span class="p">):</span>
         <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
-            <span class="sa">f</span><span class="s2">&quot;Requested key size (</span><span class="si">{</span><span class="n">key_size</span><span class="si">}</span><span class="s2">) doesn&#39;t meet&quot;</span>
-            <span class="s2">&quot;requested security level (</span><span class="si">{strength}</span><span class="s2">)&quot;</span>
+            <span class="sa">f</span><span class="s2">"Requested key size (</span><span class="si">{</span><span class="n">key_size</span><span class="si">}</span><span class="s2">) doesn't meet"</span>
+            <span class="s2">"requested security level (</span><span class="si">{strength}</span><span class="s2">)"</span>
         <span class="p">)</span>
 
     <span class="k">if</span> <span class="n">key_size</span> <span class="o">&lt;</span> <span class="mi">512</span><span class="p">:</span>
         <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
-            <span class="s2">&quot;any bit size under 2048 is unsafe. &quot;</span>
-            <span class="s2">&quot;Anything under 512 can&#39;t be handled here&quot;</span>
+            <span class="s2">"any bit size under 2048 is unsafe. "</span>
+            <span class="s2">"Anything under 512 can't be handled here"</span>
         <span class="p">)</span>
 
     <span class="c1"># I think we only need it to be even, but lets make our primes</span>
     <span class="c1"># fit into a whole number of bytes.</span>
     <span class="k">if</span> <span class="n">key_size</span> <span class="o">%</span> <span class="mi">64</span> <span class="o">!=</span> <span class="mi">0</span><span class="p">:</span>
-        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;bit_size must be a multiple of 64&quot;</span><span class="p">)</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"bit_size must be a multiple of 64"</span><span class="p">)</span>
 
     <span class="k">if</span> <span class="n">e</span> <span class="o">%</span> <span class="mi">2</span> <span class="o">!=</span> <span class="mi">1</span><span class="p">:</span>
-        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;it is odd that e isn&#39;t odd&quot;</span><span class="p">)</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"it is odd that e isn't odd"</span><span class="p">)</span>
 
     <span class="k">if</span> <span class="ow">not</span> <span class="mi">16</span> <span class="o">&lt;=</span> <span class="n">e</span><span class="o">.</span><span class="n">bit_length</span><span class="p">()</span> <span class="o">&lt;</span> <span class="mi">256</span><span class="p">:</span>
-        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;e is out of range&quot;</span><span class="p">)</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"e is out of range"</span><span class="p">)</span>
 
     <span class="k">while</span> <span class="kc">True</span><span class="p">:</span>
         <span class="k">try</span><span class="p">:</span>
             <span class="n">p</span><span class="p">,</span> <span class="n">q</span> <span class="o">=</span> <span class="n">fips186_prime_gen</span><span class="p">(</span><span class="n">key_size</span><span class="p">,</span> <span class="n">e</span><span class="o">=</span><span class="n">e</span><span class="p">,</span> <span class="n">k</span><span class="o">=</span><span class="n">k</span><span class="p">)</span>
-        <span class="k">except</span> <span class="ne">Exception</span> <span class="k">as</span> <span class="n">ex</span><span class="p">:</span>
-            <span class="k">raise</span> <span class="ne">Exception</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;prime creation error: </span><span class="si">{</span><span class="n">ex</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+        <span class="k">except</span> <span class="ne">Exception</span> <span class="k">as</span> <span class="n">ex</span><span class="p">:</span>  <span class="c1"># noqa: BLE001</span>
+            <span class="k">raise</span> <span class="ne">Exception</span><span class="p">(</span><span class="sa">f</span><span class="s2">"prime creation error: </span><span class="si">{</span><span class="n">ex</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>  <span class="c1"># noqa: TRY002</span>
         <span class="n">key</span> <span class="o">=</span> <span class="n">PrivateKey</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="n">q</span><span class="p">,</span> <span class="n">e</span><span class="p">)</span>
         <span class="k">if</span> <span class="n">key</span><span class="o">.</span><span class="n">_d</span><span class="o">.</span><span class="n">bit_length</span><span class="p">()</span> <span class="o">&lt;</span> <span class="n">key_size</span> <span class="o">//</span> <span class="mi">2</span><span class="p">:</span>
             <span class="k">continue</span>
@@ -1067,7 +1105,7 @@
     <span class="n">m</span> <span class="o">=</span> <span class="n">secrets</span><span class="o">.</span><span class="n">randbelow</span><span class="p">(</span><span class="n">key</span><span class="o">.</span><span class="n">_N</span> <span class="o">-</span> <span class="mi">2</span><span class="p">)</span> <span class="o">+</span> <span class="mi">1</span>
     <span class="n">c</span> <span class="o">=</span> <span class="n">key</span><span class="o">.</span><span class="n">pub_key</span><span class="o">.</span><span class="n">encrypt</span><span class="p">(</span><span class="n">m</span><span class="p">)</span>
     <span class="k">if</span> <span class="n">key</span><span class="o">.</span><span class="n">decrypt</span><span class="p">(</span><span class="n">c</span><span class="p">)</span> <span class="o">!=</span> <span class="n">m</span><span class="p">:</span>
-        <span class="k">raise</span> <span class="ne">Exception</span><span class="p">(</span><span class="s2">&quot;pair-wise consistency failure&quot;</span><span class="p">)</span>
+        <span class="k">raise</span> <span class="ne">Exception</span><span class="p">(</span><span class="s2">"pair-wise consistency failure"</span><span class="p">)</span>  <span class="c1"># noqa: TRY002</span>
 
     <span class="k">return</span> <span class="p">(</span><span class="n">key</span><span class="o">.</span><span class="n">pub_key</span><span class="p">,</span> <span class="n">key</span><span class="p">)</span></div>
 
@@ -1078,7 +1116,7 @@
 <span class="k">def</span><span class="w"> </span><span class="nf">fips186_prime_gen</span><span class="p">(</span>
     <span class="n">n_len</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">e</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">65537</span><span class="p">,</span> <span class="n">k</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">4</span>
 <span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Prime generation from Appendix A.1.3 of FIPS 186-5v2</span>
+<span class="w">    </span><span class="sd">"""Prime generation from Appendix A.1.3 of FIPS 186-5v2</span>
 
 <span class="sd">    :param n_len: Desired length of modulus in bits</span>
 <span class="sd">    :param e: Public exponent.</span>
@@ -1098,19 +1136,39 @@
 <span class="sd">        The condition that **p** and **q** differ in their</span>
 <span class="sd">        most significant 100 bits is relaxed when</span>
 <span class="sd">        **n_len** &lt; 2048.</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
 
-    <span class="c1"># We don&#39;t enforce Step 1 for this toy</span>
+    <span class="c1"># We don't enforce Step 1 for this toy</span>
+    <span class="c1"># but we do warn</span>
+    <span class="k">if</span> <span class="n">n_len</span><span class="o">.</span><span class="n">bit_length</span><span class="p">()</span> <span class="o">&lt;</span> <span class="n">MIN_STD_KEYSIZE</span><span class="p">:</span>
+        <span class="n">logger</span><span class="o">.</span><span class="n">warning</span><span class="p">(</span>
+            <span class="sa">f</span><span class="s2">"Keysize (</span><span class="si">{</span><span class="n">n_len</span><span class="o">.</span><span class="n">bit_length</span><span class="p">()</span><span class="si">}</span><span class="s2">) is smaller than required (</span><span class="si">{</span><span class="n">MIN_STD_KEYSIZE</span><span class="si">}</span><span class="s2">)"</span>
+        <span class="p">)</span>
 
     <span class="c1"># Step 2</span>
     <span class="k">if</span> <span class="ow">not</span> <span class="p">(</span><span class="mi">16</span> <span class="o">&lt;=</span> <span class="n">e</span><span class="o">.</span><span class="n">bit_length</span><span class="p">()</span> <span class="o">&lt;=</span> <span class="mi">256</span><span class="p">):</span>
-        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;e is out of range&quot;</span><span class="p">)</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"e is out of range"</span><span class="p">)</span>
     <span class="k">if</span> <span class="n">e</span> <span class="o">%</span> <span class="mi">2</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
-        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;e is odd in that it isn&#39;t odd&quot;</span><span class="p">)</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"e is odd in that it isn't odd"</span><span class="p">)</span>
 
-    <span class="c1"># We don&#39;t do step 3</span>
+    <span class="c1"># We don't do step 3</span>
 
     <span class="n">prime_size</span> <span class="o">=</span> <span class="n">n_len</span> <span class="o">//</span> <span class="mi">2</span>
+
+    <span class="c1"># The lower bound for a prime is sqrt(2)(2^{(prime_size) – 1})</span>
+    <span class="c1"># and is checked in steps 4.4 and 5.4 using the</span>
+    <span class="c1"># most signification bits of sqrt(2)</span>
+
+    <span class="c1"># root2_bits = utils.mantissa_to_int(value=math.sqrt(2), prec = 32)</span>
+    <span class="n">root2_bits</span> <span class="o">=</span> <span class="mh">0xB504F333</span>  <span class="c1"># the leading bits of sqrt(2)</span>
+    <span class="n">root2_bits</span> <span class="o">+=</span> <span class="mi">1</span>  <span class="c1"># Round up so we never allow something we shouldn't</span>
+
+    <span class="c1"># A nasty hack to allow us to work with very small primes</span>
+    <span class="k">if</span> <span class="n">prime_size</span> <span class="o">&lt;</span> <span class="n">root2_bits</span><span class="o">.</span><span class="n">bit_length</span><span class="p">():</span>
+        <span class="c1"># We truncate this set of bits to ensure it is not larger than our prime</span>
+        <span class="n">root2_bits</span> <span class="o">&gt;&gt;=</span> <span class="n">root2_bits</span><span class="o">.</span><span class="n">bit_length</span><span class="p">()</span> <span class="o">-</span> <span class="n">prime_size</span>
+
+    <span class="n">lower_bound</span> <span class="o">=</span> <span class="n">root2_bits</span> <span class="o">&lt;&lt;</span> <span class="p">(</span><span class="n">prime_size</span> <span class="o">-</span> <span class="n">root2_bits</span><span class="o">.</span><span class="n">bit_length</span><span class="p">())</span>
 
     <span class="c1"># Standard says p and q must differ within their 100 most significant</span>
     <span class="c1"># bits, but that prevents us from generating some of our standard defying</span>
@@ -1131,59 +1189,65 @@
 
     <span class="n">i</span> <span class="o">=</span> <span class="mi">0</span>  <span class="c1"># Step 4.1</span>
     <span class="k">while</span> <span class="kc">True</span><span class="p">:</span>
-        <span class="n">p</span> <span class="o">=</span> <span class="n">secrets</span><span class="o">.</span><span class="n">randbits</span><span class="p">(</span><span class="n">prime_size</span> <span class="o">-</span> <span class="mi">2</span><span class="p">)</span>  <span class="c1"># Step 4.2</span>
-        <span class="n">p</span> <span class="o">+=</span> <span class="mh">0x3</span> <span class="o">&lt;&lt;</span> <span class="p">(</span><span class="n">prime_size</span> <span class="o">-</span> <span class="mi">2</span><span class="p">)</span>
+        <span class="n">p</span> <span class="o">=</span> <span class="n">secrets</span><span class="o">.</span><span class="n">randbits</span><span class="p">(</span><span class="n">prime_size</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span>  <span class="c1"># Step 4.2</span>
+        <span class="n">p</span> <span class="o">+=</span> <span class="mi">1</span> <span class="o">&lt;&lt;</span> <span class="p">(</span><span class="n">prime_size</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span>
 
         <span class="c1"># Step 4.3 options (without options)</span>
         <span class="k">if</span> <span class="n">p</span> <span class="o">%</span> <span class="mi">2</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
             <span class="n">p</span> <span class="o">+=</span> <span class="mi">1</span>
 
-        <span class="c1"># Step 4.4 is not needed given how p is constructed</span>
-        <span class="c1"># if p &gt;&gt; (prime_size - 2) != 0x03:  continue</span>
+        <span class="c1"># Step 4.4</span>
+        <span class="k">if</span> <span class="n">p</span> <span class="o">&lt;</span> <span class="n">lower_bound</span><span class="p">:</span>
+            <span class="k">continue</span>
 
-        <span class="k">if</span> <span class="n">gcd</span><span class="p">(</span><span class="n">p</span> <span class="o">-</span> <span class="mi">1</span><span class="p">,</span> <span class="n">e</span><span class="p">)</span> <span class="o">==</span> <span class="mi">1</span><span class="p">:</span>  <span class="c1"># Step 4.5</span>
+        <span class="k">if</span> <span class="n">gcd</span><span class="p">(</span><span class="n">p</span> <span class="o">-</span> <span class="mi">1</span><span class="p">,</span> <span class="n">e</span><span class="p">)</span> <span class="o">==</span> <span class="mi">1</span><span class="p">:</span>  <span class="c1"># Step 4.5  # noqa: SIM102</span>
             <span class="k">if</span> <span class="n">probably_prime</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="n">k</span><span class="p">):</span>
                 <span class="k">break</span>
 
         <span class="n">i</span> <span class="o">+=</span> <span class="mi">1</span>  <span class="c1"># Step 4.6</span>
         <span class="k">if</span> <span class="n">i</span> <span class="o">&gt;=</span> <span class="mi">5</span> <span class="o">*</span> <span class="n">prime_size</span><span class="p">:</span>  <span class="c1"># Step 4.7</span>
-            <span class="k">raise</span> <span class="ne">Exception</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Failure generating p: i = </span><span class="si">{</span><span class="n">i</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+            <span class="k">raise</span> <span class="ne">Exception</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Failure generating p: i = </span><span class="si">{</span><span class="n">i</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>  <span class="c1"># noqa: TRY002</span>
 
-    <span class="c1"># q is much the same, but we also check that it isn&#39;t too close to p</span>
+    <span class="c1"># Broken out of while loop looking for</span>
+    <span class="n">logger</span><span class="o">.</span><span class="n">info</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Prime p found after </span><span class="si">{</span><span class="n">i</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="si">}</span><span class="s2"> primality tests."</span><span class="p">)</span>
+
+    <span class="c1"># q is much the same, but we also check that it isn't too close to p</span>
     <span class="n">i</span> <span class="o">=</span> <span class="mi">0</span>  <span class="c1"># Step 5.1</span>
     <span class="k">while</span> <span class="kc">True</span><span class="p">:</span>
-        <span class="n">q</span> <span class="o">=</span> <span class="n">secrets</span><span class="o">.</span><span class="n">randbits</span><span class="p">(</span><span class="n">prime_size</span> <span class="o">-</span> <span class="mi">2</span><span class="p">)</span>  <span class="c1"># Step 5.2</span>
-        <span class="n">q</span> <span class="o">+=</span> <span class="mh">0x3</span> <span class="o">&lt;&lt;</span> <span class="p">(</span><span class="n">prime_size</span> <span class="o">-</span> <span class="mi">2</span><span class="p">)</span>
+        <span class="n">q</span> <span class="o">=</span> <span class="n">secrets</span><span class="o">.</span><span class="n">randbits</span><span class="p">(</span><span class="n">prime_size</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span>  <span class="c1"># Step 5.2</span>
+        <span class="n">q</span> <span class="o">+=</span> <span class="mi">1</span> <span class="o">&lt;&lt;</span> <span class="p">(</span><span class="n">prime_size</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span>
 
         <span class="k">if</span> <span class="n">q</span> <span class="o">%</span> <span class="mi">2</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>  <span class="c1"># Step 5.3 without options</span>
             <span class="n">q</span> <span class="o">+=</span> <span class="mi">1</span>
 
-        <span class="c1"># Step 5.4 is not needed given how q is constructed</span>
-        <span class="c1"># if q &gt;&gt; (prime_size - 2) != 0x03:  continue</span>
+        <span class="c1"># Step 5.4</span>
+        <span class="k">if</span> <span class="n">q</span> <span class="o">&lt;</span> <span class="n">lower_bound</span><span class="p">:</span>
+            <span class="k">continue</span>
 
         <span class="k">if</span> <span class="p">(</span><span class="n">p</span> <span class="o">&gt;&gt;</span> <span class="n">shift</span><span class="p">)</span> <span class="o">==</span> <span class="p">(</span><span class="n">q</span> <span class="o">&gt;&gt;</span> <span class="n">shift</span><span class="p">):</span>  <span class="c1"># Step 5.5</span>
             <span class="k">continue</span>
 
-        <span class="k">if</span> <span class="n">gcd</span><span class="p">(</span><span class="n">q</span> <span class="o">-</span> <span class="mi">1</span><span class="p">,</span> <span class="n">e</span><span class="p">)</span> <span class="o">==</span> <span class="mi">1</span><span class="p">:</span>  <span class="c1"># Step 5.6</span>
+        <span class="k">if</span> <span class="n">gcd</span><span class="p">(</span><span class="n">q</span> <span class="o">-</span> <span class="mi">1</span><span class="p">,</span> <span class="n">e</span><span class="p">)</span> <span class="o">==</span> <span class="mi">1</span><span class="p">:</span>  <span class="c1"># Step 5.6  # noqa: SIM102</span>
             <span class="k">if</span> <span class="n">probably_prime</span><span class="p">(</span><span class="n">q</span><span class="p">,</span> <span class="n">k</span><span class="p">):</span>
+                <span class="n">logger</span><span class="o">.</span><span class="n">info</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Prime q found after </span><span class="si">{</span><span class="n">i</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="si">}</span><span class="s2"> primality tests."</span><span class="p">)</span>
                 <span class="k">return</span> <span class="n">p</span><span class="p">,</span> <span class="n">q</span>
 
         <span class="n">i</span> <span class="o">+=</span> <span class="mi">1</span>  <span class="c1"># Step 5.7</span>
 
         <span class="k">if</span> <span class="n">i</span> <span class="o">&gt;=</span> <span class="mi">5</span> <span class="o">*</span> <span class="n">prime_size</span><span class="p">:</span>  <span class="c1"># Step 5.8</span>
-            <span class="k">raise</span> <span class="ne">Exception</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Failure generating q: i = </span><span class="si">{</span><span class="n">i</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span></div>
+            <span class="k">raise</span> <span class="ne">Exception</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Failure generating q: i = </span><span class="si">{</span><span class="n">i</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>  <span class="c1"># noqa: TRY002</span></div>
 
 
 
 <div class="viewcode-block" id="estimate_strength">
 <a class="viewcode-back" href="../../modules/rsa/keygen.html#toy_crypto.rsa.estimate_strength">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">estimate_strength</span><span class="p">(</span><span class="n">key_size</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span><span class="p">:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Strength estimate for key size.</span>
+<span class="w">    </span><span class="sd">"""Strength estimate for key size.</span>
 
 <span class="sd">    From NIST SP-800-56B r2 Appendix D.</span>
 
 <span class="sd">    :param key_size: Modulus size in bits</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
 
     <span class="n">pre_baked</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">int</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span>
         <span class="mi">512</span><span class="p">:</span> <span class="mi">56</span><span class="p">,</span>
@@ -1206,7 +1270,7 @@
     <span class="n">ln2</span> <span class="o">=</span> <span class="mf">0.6931471805599453</span>
 
     <span class="c1"># I had a bug in simple math, so this got broken into lots</span>
-    <span class="c1"># of intermediate values. I&#39;m going to hope that the compiler</span>
+    <span class="c1"># of intermediate values. I'm going to hope that the compiler</span>
     <span class="c1"># cleans this up.</span>
     <span class="n">bln2</span> <span class="o">=</span> <span class="n">key_size</span> <span class="o">*</span> <span class="n">ln2</span>  <span class="c1"># nBits x ln 2</span>
     <span class="n">log_bln2</span> <span class="o">=</span> <span class="n">math</span><span class="o">.</span><span class="n">log</span><span class="p">(</span><span class="n">bln2</span><span class="p">)</span>
@@ -1247,8 +1311,8 @@
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf"></script>
-<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf"></script>
+  <script defer src="../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -1259,7 +1323,7 @@
 
   <p class="copyright">
     
-      © Copyright 2024–2025 Jeffrey Goldberg.
+      © Copyright 2024–2026 Jeffrey Goldberg.
       <br/>
     
   </p>
@@ -1269,7 +1333,6 @@
 
   <p class="sphinx-version">
     Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 8.2.3.
-    <br/>
   </p>
 </div>
       
@@ -1282,7 +1345,7 @@
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.16.1.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.24.0.
 </p></div>
       
     </div>

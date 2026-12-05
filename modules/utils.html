@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 
 
@@ -8,7 +7,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Utility functions &#8212; ToyCrypto 0.6.1 documentation</title>
+    <title>Utility functions &#8212; ToyCrypto 0.6.2 documentation</title>
   
   
   
@@ -27,44 +26,52 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+  <link href="../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx_paramlinks.css" />
   
   <!-- So that users can add custom icons -->
-  <script src="../_static/scripts/fontawesome.js?digest=8878045cc6db502f8baf"></script>
+  <script defer src="../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf" />
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
 
-    <script src="../_static/documentation_options.js?v=2bd037f0"></script>
+    <script src="../_static/documentation_options.js?v=1c28bd9a"></script>
     <script src="../_static/doctools.js?v=9bcbadda"></script>
     <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
     <script async="async" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'modules/utils';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
     <link rel="next" title="Bit manipulation utilities" href="bit_utils.html" />
     <link rel="prev" title="Random Numbers" href="rand.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="0.6.1" />
+  <meta name="docsearch:version" content="0.6.2" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
   </head>
-  
-  
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
-
+  <body data-default-mode="">
   
   
   <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
     <i class="fa-solid fa-arrow-up"></i>Back to top</button>
-
+  
+  
+  
   
   <dialog id="pst-search-dialog">
     
@@ -90,9 +97,9 @@
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -112,7 +119,7 @@
   
   
   
-    <p class="title logo__title">ToyCrypto (0.6.1)</p>
+    <p class="title logo__title">ToyCrypto (0.6.2)</p>
   
 </a></div>
     
@@ -142,7 +149,7 @@
 
 <li class="nav-item current active">
   <a class="nav-link nav-internal" href="index.html">
-    The modules
+    Modules
   </a>
 </li>
 
@@ -164,7 +171,7 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -174,11 +181,18 @@
       
         <div class="navbar-item">
 
-<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
-  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
-  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
-  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
-</button></div>
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
       
         <div class="navbar-item"><ul class="navbar-icon-links"
     aria-label="Icon Links">
@@ -202,8 +216,7 @@
           
           
           
-          <a href="https://github.com/jpgoldberg/toy-crypto-math" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i>
-            <span class="sr-only">GitHub</span></a>
+          <a href="https://github.com/jpgoldberg/toy-crypto-math" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
         </li>
 </ul></div>
       
@@ -214,7 +227,7 @@
   
     <div class="navbar-persistent--mobile">
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -223,7 +236,7 @@
   
 
   
-    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -237,7 +250,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -269,7 +282,7 @@
 
 <li class="nav-item current active">
   <a class="nav-link nav-internal" href="index.html">
-    The modules
+    Modules
   </a>
 </li>
 
@@ -292,11 +305,18 @@
         
           <div class="navbar-item">
 
-<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
-  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
-  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
-  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
-</button></div>
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
         
           <div class="navbar-item"><ul class="navbar-icon-links"
     aria-label="Icon Links">
@@ -320,8 +340,7 @@
           
           
           
-          <a href="https://github.com/jpgoldberg/toy-crypto-math" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i>
-            <span class="sr-only">GitHub</span></a>
+          <a href="https://github.com/jpgoldberg/toy-crypto-math" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
         </li>
 </ul></div>
         
@@ -331,6 +350,7 @@
   
     <div class="sidebar-primary-items__start sidebar-primary__section">
         <div class="sidebar-primary-item">
+
 <nav class="bd-docs-nav bd-links"
      aria-label="Section Navigation">
   <p class="bd-links__title" role="heading" aria-level="1">Section Navigation</p>
@@ -358,7 +378,7 @@
 </ul>
 </details></li>
 <li class="toctree-l1"><a class="reference internal" href="rand.html">Random Numbers</a></li>
-<li class="toctree-l1 current active"><a class="current reference internal" href="#">Utility functions</a></li>
+<li class="toctree-l1 current active"><a aria-current="page" class="current reference internal" href="#">Utility functions</a></li>
 <li class="toctree-l1"><a class="reference internal" href="bit_utils.html">Bit manipulation utilities</a></li>
 <li class="toctree-l1"><a class="reference internal" href="types.html">Types</a></li>
 </ul>
@@ -411,11 +431,11 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-home"></i>
+        <i class="fa-solid fa-house"></i>
       </a>
     </li>
     
-    <li class="breadcrumb-item"><a href="index.html" class="nav-link">The modules</a></li>
+    <li class="breadcrumb-item"><a href="index.html" class="nav-link">Modules</a></li>
     
     <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">Utility functions</span></li>
   </ul>
@@ -523,7 +543,7 @@ would otherwise fail.</p>
 </dl>
 </dd></dl>
 
-<p>This is yet another function where talking a logarithm (base 2 this time)
+<p>This is yet another function where taking a logarithm (base 2 this time)
 would be the mathematically nice way to do things,</p>
 <div class="math notranslate nohighlight">
 \[p = \lceil \log_2(n) \rceil\]</div>
@@ -582,12 +602,12 @@ equidistant from n</p>
 <p>The <code class="xref py py-func docutils literal notranslate"><span class="pre">utils.xor()</span></code> and the class <code class="xref py py-class docutils literal notranslate"><span class="pre">utils.Xor</span></code> provide utilities for xoring strings of bytes together. There is some asymmetry between the two arguments. The <code class="docutils literal notranslate"><span class="pre">message</span></code> can be an <code class="xref py py-class docutils literal notranslate"><span class="pre">collections.abc.Iterator</span></code> as well as <code class="xref py py-class docutils literal notranslate"><span class="pre">bytes</span></code>. The <code class="docutils literal notranslate"><span class="pre">pad</span></code> arguement on the other hand, is expected to be <code class="xref py py-class docutils literal notranslate"><span class="pre">bytes</span></code> only (in this version.) The <code class="docutils literal notranslate"><span class="pre">pad</span></code> argument is will be repeated if it is shorter than the message.</p>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
-<p>The <a class="reference internal" href="types.html#toy_crypto.types.Byte" title="toy_crypto.types.Byte"><code class="xref py py-type docutils literal notranslate"><span class="pre">Byte</span></code></a> type is just a type alias for <code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code>. There is no run time nor type checking mechanism that prevents you from passing an <code class="docutils literal notranslate"><span class="pre">Iterator[Byte]</span></code> message that contains integers outside of the range that would be expected for a byte.
+<p>The <code class="xref py py-type docutils literal notranslate"><span class="pre">Byte</span></code> type is just a type alias for <code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code>. There is no run time nor type checking mechanism that prevents you from passing an <code class="docutils literal notranslate"><span class="pre">Iterator[Byte]</span></code> message that contains integers outside of the range that would be expected for a byte.
 If you do so, bad things will happen. If you are lucky some exception from the bowels of Python will be raised in a way that will help you identify the error. If you are unlucky, you will silently get garbage results.</p>
 </div>
 <dl class="py class">
 <dt class="sig sig-object py" id="toy_crypto.utils.Xor">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">toy_crypto.utils.</span></span><span class="sig-name descname"><span class="pre">Xor</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">message</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Iterator</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">bytes</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pad</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bytes</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="reference internal" href="../_modules/toy_crypto/utils.html#Xor"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#toy_crypto.utils.Xor" title="Link to this definition">#</a></dt>
+<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">toy_crypto.utils.</span></span><span class="sig-name descname"><span class="pre">Xor</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">message:</span> <span class="pre">~collections.abc.Iterator[~typing.Annotated[int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">&lt;toy_crypto.types.ValueRange</span> <span class="pre">object</span> <span class="pre">at</span> <span class="pre">0x75c737795310&gt;]]</span> <span class="pre">|</span> <span class="pre">bytes</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pad:</span> <span class="pre">bytes</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="reference internal" href="../_modules/toy_crypto/utils.html#Xor"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#toy_crypto.utils.Xor" title="Link to this definition">#</a></dt>
 <dd><p>Iterator that spits out xor of message with (repeated) pad.</p>
 <p>The iterator will run through successful bytes of message
 xor-ing those with successive bytes of pad, repeating
@@ -605,7 +625,7 @@ pad if pad is shorter than message.</p>
 
 <dl class="py function">
 <dt class="sig sig-object py" id="toy_crypto.utils.xor">
-<span class="sig-prename descclassname"><span class="pre">toy_crypto.utils.</span></span><span class="sig-name descname"><span class="pre">xor</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">message</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bytes</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">Iterator</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pad</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bytes</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">bytes</span></span></span><a class="reference internal" href="../_modules/toy_crypto/utils.html#xor"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#toy_crypto.utils.xor" title="Link to this definition">#</a></dt>
+<span class="sig-prename descclassname"><span class="pre">toy_crypto.utils.</span></span><span class="sig-name descname"><span class="pre">xor</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="pre">message:</span> <span class="pre">bytes</span> <span class="pre">|</span> <span class="pre">~collections.abc.Iterator[~typing.Annotated[int,</span> <span class="pre">&lt;toy_crypto.types.ValueRange</span> <span class="pre">object</span> <span class="pre">at</span> <span class="pre">0x75c737795310&gt;]],</span> <span class="pre">pad:</span> <span class="pre">bytes</span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">bytes</span></span></span><a class="reference internal" href="../_modules/toy_crypto/utils.html#xor"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#toy_crypto.utils.xor" title="Link to this definition">#</a></dt>
 <dd><p>Returns the xor of message with a (repeated) pad.</p>
 <p>The pad is repeated if it is shorter than m.
 This can be thought of as bytewise Vigenère.</p>
@@ -623,33 +643,33 @@ This can be thought of as bytewise Vigenère.</p>
 </dd></dl>
 
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">toy_crypto.utils</span><span class="w"> </span><span class="kn">import</span> <span class="n">xor</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">message</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">&quot;Attack at dawn!&quot;</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">pad</span> <span class="o">=</span> <span class="nb">bytes</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span> <span class="o">+</span> <span class="nb">bytes</span><span class="o">.</span><span class="n">fromhex</span><span class="p">(</span><span class="s2">&quot;00 14 04 05 00&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">message</span> <span class="o">=</span> <span class="sa">b</span><span class="s2">"Attack at dawn!"</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">pad</span> <span class="o">=</span> <span class="nb">bytes</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span> <span class="o">+</span> <span class="nb">bytes</span><span class="o">.</span><span class="n">fromhex</span><span class="p">(</span><span class="s2">"00 14 04 05 00"</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">modified_message</span> <span class="o">=</span> <span class="n">xor</span><span class="p">(</span><span class="n">message</span><span class="p">,</span> <span class="n">pad</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">modified_message</span>
-<span class="go">b&#39;Attack at dusk!&#39;</span>
+<span class="go">b'Attack at dusk!'</span>
 </pre></div>
 </div>
 </section>
 <section id="encodings-for-the-rsa-129-challenge">
 <h2>Encodings for the RSA 129 challenge<a class="headerlink" href="#encodings-for-the-rsa-129-challenge" title="Link to this heading">#</a></h2>
-<p>Martin <span id="id1"><a class="reference internal" href="../bibliography.html#id2" title="Martin Gardner. Mathematical games a new kind of cipher that would take millions of years to break. Scientific American, pages 120-124, August 1977.">Gardner</a></span> first reported the Rivest, Shamir, and Adleman (RSA) in <span id="id2"><a class="reference internal" href="../bibliography.html#id2" title="Martin Gardner. Mathematical games a new kind of cipher that would take millions of years to break. Scientific American, pages 120-124, August 1977.">1977</a></span>.
+<p>Martin <span class="bibtex-citation" id="id1"><a class="reference internal" href="../bibliography.html#id2" title="Martin Gardner. Mathematical games a new kind of cipher that would take millions of years to break. Scientific American, pages 120-124, August 1977.">Gardner</a></span> first reported the Rivest, Shamir, and Adleman (RSA) algorithm in <span class="bibtex-citation" id="id2"><a class="reference internal" href="../bibliography.html#id2" title="Martin Gardner. Mathematical games a new kind of cipher that would take millions of years to break. Scientific American, pages 120-124, August 1977.">1977</a></span>.
 The examples and challenge described in it used an encoding scheme
 between text and (large) integers.
 This class provides an encoder and decoder for that scheme.</p>
 <p>We will take the magic words, decrypted in
-<span id="id3"><a class="reference internal" href="../bibliography.html#id3" title="Derek Atkins, Michael Graff, Arjen K. Lenstra, and Paul C. Leyland. The magic words are squeamish ossifrage. In Josef Pieprzyk and Reihanah Safavi-Naini, editors, Advances in Cryptology — ASIACRYPT'94, 261–277. Berlin, Heidelberg, 1995. Springer Berlin Heidelberg.">1995</a></span> by
-<span id="id4"><a class="reference internal" href="../bibliography.html#id3" title="Derek Atkins, Michael Graff, Arjen K. Lenstra, and Paul C. Leyland. The magic words are squeamish ossifrage. In Josef Pieprzyk and Reihanah Safavi-Naini, editors, Advances in Cryptology — ASIACRYPT'94, 261–277. Berlin, Heidelberg, 1995. Springer Berlin Heidelberg.">Atkins, Graff, Lenstra, and Leyland</a></span>
+<span class="bibtex-citation" id="id3"><a class="reference internal" href="../bibliography.html#id3" title="Derek Atkins, Michael Graff, Arjen K. Lenstra, and Paul C. Leyland. The magic words are squeamish ossifrage. In Josef Pieprzyk and Reihanah Safavi-Naini, editors, Advances in Cryptology — ASIACRYPT'94, 261–277. Berlin, Heidelberg, 1995. Springer Berlin Heidelberg.">1995</a></span> by
+<span class="bibtex-citation" id="id4"><a class="reference internal" href="../bibliography.html#id3" title="Derek Atkins, Michael Graff, Arjen K. Lenstra, and Paul C. Leyland. The magic words are squeamish ossifrage. In Josef Pieprzyk and Reihanah Safavi-Naini, editors, Advances in Cryptology — ASIACRYPT'94, 261–277. Berlin, Heidelberg, 1995. Springer Berlin Heidelberg.">Atkins, Graff, Lenstra, and Leyland</a></span>
 with the help of a large number of volunteers,
 from that challenge for our example:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">toy_crypto.utils</span><span class="w"> </span><span class="kn">import</span> <span class="n">Rsa129</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">decrypted</span> <span class="o">=</span> <span class="mi">200805001301070903002315180419000118050019172105011309190800151919090618010705</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">Rsa129</span><span class="o">.</span><span class="n">decode</span><span class="p">(</span><span class="n">decrypted</span><span class="p">)</span>
-<span class="go">&#39;THE MAGIC WORDS ARE SQUEAMISH OSSIFRAGE&#39;</span>
+<span class="go">'THE MAGIC WORDS ARE SQUEAMISH OSSIFRAGE'</span>
 </pre></div>
 </div>
-<p>And we will use an example from <span id="id5">[<a class="reference internal" href="../bibliography.html#id2" title="Martin Gardner. Mathematical games a new kind of cipher that would take millions of years to break. Scientific American, pages 120-124, August 1977.">Gardner, 1977</a>]</span>.</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">latin_text</span> <span class="o">=</span> <span class="s2">&quot;ITS ALL GREEK TO ME&quot;</span>
+<p>And we will use an example from <span class="bibtex-citation" id="id5">[<a class="reference internal" href="../bibliography.html#id2" title="Martin Gardner. Mathematical games a new kind of cipher that would take millions of years to break. Scientific American, pages 120-124, August 1977.">Gardner, 1977</a>]</span>.</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">latin_text</span> <span class="o">=</span> <span class="s2">"ITS ALL GREEK TO ME"</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">encoded</span> <span class="o">=</span> <span class="n">Rsa129</span><span class="o">.</span><span class="n">encode</span><span class="p">(</span><span class="n">latin_text</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">encoded</span>
 <span class="go">9201900011212000718050511002015001305</span>
@@ -703,27 +723,27 @@ library instead of this.
 I include my own, inferior version, simply because I wanted to reduce
 dependencies.</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">toy_crypto.utils</span><span class="w"> </span><span class="kn">import</span> <span class="n">FrozenBidict</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">bi_mapping</span> <span class="o">=</span> <span class="n">FrozenBidict</span><span class="p">(</span><span class="s2">&quot;ABCDEF&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">bi_mapping</span> <span class="o">=</span> <span class="n">FrozenBidict</span><span class="p">(</span><span class="s2">"ABCDEF"</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">bi_mapping</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span>
-<span class="go">&#39;C&#39;</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">bi_mapping</span><span class="o">.</span><span class="n">inverse</span><span class="p">[</span><span class="s1">&#39;C&#39;</span><span class="p">]</span>
+<span class="go">'C'</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">bi_mapping</span><span class="o">.</span><span class="n">inverse</span><span class="p">[</span><span class="s1">'C'</span><span class="p">]</span>
 <span class="go">2</span>
 </pre></div>
 </div>
 <p>This also can be initialized with a dictionary as long as the values in the
 the dictionary are hashable.</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">d</span> <span class="o">=</span> <span class="p">{</span> <span class="s2">&quot;eggs&quot;</span><span class="p">:</span> <span class="s2">&quot;ok&quot;</span><span class="p">,</span> <span class="s2">&quot;bacon&quot;</span><span class="p">:</span> <span class="s2">&quot;yummy&quot;</span><span class="p">,</span> <span class="s2">&quot;SPAM&quot;</span><span class="p">:</span> <span class="s2">&quot;essential&quot;</span><span class="p">}</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">d</span> <span class="o">=</span> <span class="p">{</span> <span class="s2">"eggs"</span><span class="p">:</span> <span class="s2">"ok"</span><span class="p">,</span> <span class="s2">"bacon"</span><span class="p">:</span> <span class="s2">"yummy"</span><span class="p">,</span> <span class="s2">"SPAM"</span><span class="p">:</span> <span class="s2">"essential"</span><span class="p">}</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">tastes</span> <span class="o">=</span> <span class="n">FrozenBidict</span><span class="p">(</span><span class="n">d</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">tastes</span><span class="p">[</span><span class="s2">&quot;bacon&quot;</span><span class="p">]</span>
-<span class="go">&#39;yummy&#39;</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">tastes</span><span class="o">.</span><span class="n">inverse</span><span class="p">[</span><span class="s2">&quot;essential&quot;</span><span class="p">]</span>
-<span class="go">&#39;SPAM&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">tastes</span><span class="p">[</span><span class="s2">"bacon"</span><span class="p">]</span>
+<span class="go">'yummy'</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">tastes</span><span class="o">.</span><span class="n">inverse</span><span class="p">[</span><span class="s2">"essential"</span><span class="p">]</span>
+<span class="go">'SPAM'</span>
 </pre></div>
 </div>
 <p>The <a class="reference internal" href="#toy_crypto.utils.FrozenBidict" title="toy_crypto.utils.FrozenBidict"><code class="xref py py-class docutils literal notranslate"><span class="pre">FrozenBidict</span></code></a> is type parameterized,
 with types representing the forward direction of the mapping,
 so the annotated versions of the above would be</p>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">bi_mapping</span><span class="p">:</span> <span class="n">FrozenBidict</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="n">FrozenBidict</span><span class="p">(</span><span class="s2">&quot;ABCDEF&quot;</span><span class="p">)</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">bi_mapping</span><span class="p">:</span> <span class="n">FrozenBidict</span><span class="p">[</span><span class="nb">int</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="n">FrozenBidict</span><span class="p">(</span><span class="s2">"ABCDEF"</span><span class="p">)</span>
 <span class="n">tastes</span><span class="p">:</span> <span class="n">FrozenBidict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="n">FrozenBidict</span><span class="p">(</span><span class="n">d</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -738,7 +758,7 @@ and functions in the outstanding
 <a class="reference external" href="https://bidict.readthedocs.io/en/main/">bidict library</a>.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><p><span class="target" id="toy_crypto.utils.FrozenBidict.params.s"></span><strong>s</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.utils.FrozenBidict.params.s">¶</a> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">Sequence</span></code>[<code class="xref py py-class docutils literal notranslate"><span class="pre">TypeVar</span></code>(<code class="docutils literal notranslate"><span class="pre">V</span></code>, bound= <code class="xref py py-class docutils literal notranslate"><span class="pre">Hashable</span></code>)] | <code class="xref py py-class docutils literal notranslate"><span class="pre">Mapping</span></code>[<code class="xref py py-class docutils literal notranslate"><span class="pre">TypeVar</span></code>(<code class="docutils literal notranslate"><span class="pre">K</span></code>, bound= <code class="xref py py-class docutils literal notranslate"><span class="pre">Hashable</span></code> | <code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code>), <code class="xref py py-class docutils literal notranslate"><span class="pre">TypeVar</span></code>(<code class="docutils literal notranslate"><span class="pre">V</span></code>, bound= <code class="xref py py-class docutils literal notranslate"><span class="pre">Hashable</span></code>)]</span>)</p>
+<dd class="field-odd"><p><span class="target" id="toy_crypto.utils.FrozenBidict.params.s"></span><strong>s</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.utils.FrozenBidict.params.s">¶</a> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">Sequence</span></code>[<code class="xref py py-class docutils literal notranslate"><span class="pre">TypeVar</span></code>(<code class="docutils literal notranslate"><span class="pre">V</span></code>, bound= <code class="xref py py-class docutils literal notranslate"><span class="pre">Hashable</span></code>)] | <code class="xref py py-class docutils literal notranslate"><span class="pre">Mapping</span></code>[<code class="xref py py-class docutils literal notranslate"><span class="pre">TypeVar</span></code>(<code class="docutils literal notranslate"><span class="pre">K</span></code>, bound= <code class="xref py py-class docutils literal notranslate"><span class="pre">Hashable</span></code>), <code class="xref py py-class docutils literal notranslate"><span class="pre">TypeVar</span></code>(<code class="docutils literal notranslate"><span class="pre">V</span></code>, bound= <code class="xref py py-class docutils literal notranslate"><span class="pre">Hashable</span></code>)]</span>)</p>
 </dd>
 </dl>
 <dl class="py property">
@@ -777,7 +797,7 @@ piece of code.</p></li>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
-<li><p><span class="target" id="toy_crypto.utils.find_zero.params.function"></span><strong>function</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.utils.find_zero.params.function">¶</a> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Callable</span></code>[[<code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code>], <code class="xref py py-class docutils literal notranslate"><span class="pre">float</span></code>]</span>) – The function for which you want to find the zero.
+<li><p><span class="target" id="toy_crypto.utils.find_zero.params.function"></span><strong>function</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.utils.find_zero.params.function">¶</a> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">Callable</span></code>[[<code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code>], <code class="xref py py-class docutils literal notranslate"><span class="pre">float</span></code>]</span>) – The function for which you want to find the zero.
 Must be non-decreasing.</p></li>
 <li><p><span class="target" id="toy_crypto.utils.find_zero.params.initial_estimate"></span><strong>initial_estimate</strong><a class="paramlink headerlink reference internal" href="#toy_crypto.utils.find_zero.params.initial_estimate">¶</a> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code></span>, default: <code class="docutils literal notranslate"><span class="pre">0</span></code>) – The closer this is to the actual zero,
 the less the computer will need to work to find it.</p></li>
@@ -877,7 +897,7 @@ specific need in <a class="reference internal" href="birthday.html#toy_crypto.bi
             
             
               
-                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
@@ -887,8 +907,8 @@ specific need in <a class="reference internal" href="birthday.html#toy_crypto.bi
     class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> On this page
   </div>
-  <nav class="bd-toc-nav page-toc" aria-labelledby="pst-page-navigation-heading-2">
-    <ul class="visible nav section-nav flex-column">
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#toy_crypto.utils.digit_count"><code class="docutils literal notranslate"><span class="pre">digit_count()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#toy_crypto.utils.next_power2"><code class="docutils literal notranslate"><span class="pre">next_power2()</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#toy_crypto.utils.nearest_multiple"><code class="docutils literal notranslate"><span class="pre">nearest_multiple()</span></code></a></li>
@@ -921,13 +941,13 @@ specific need in <a class="reference internal" href="birthday.html#toy_crypto.bi
   </nav></div>
 
   <div class="sidebar-secondary-item">
-  <div role="note" aria-label="source link">
-    <h3>This Page</h3>
-    <ul class="this-page-menu">
-      <li><a href="../_sources/modules/utils.rst.txt"
-            rel="nofollow">Show Source</a></li>
-    </ul>
-   </div></div>
+
+  <div class="tocsection sourcelink">
+    <a href="../_sources/modules/utils.rst.txt">
+      <i class="fa-solid fa-file-lines"></i> Show Source
+    </a>
+  </div>
+</div>
 
 </div></div>
               
@@ -942,8 +962,8 @@ specific need in <a class="reference internal" href="birthday.html#toy_crypto.bi
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf"></script>
+  <script defer src="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -954,7 +974,7 @@ specific need in <a class="reference internal" href="birthday.html#toy_crypto.bi
 
   <p class="copyright">
     
-      © Copyright 2024–2025 Jeffrey Goldberg.
+      © Copyright 2024–2026 Jeffrey Goldberg.
       <br/>
     
   </p>
@@ -964,7 +984,6 @@ specific need in <a class="reference internal" href="birthday.html#toy_crypto.bi
 
   <p class="sphinx-version">
     Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 8.2.3.
-    <br/>
   </p>
 </div>
       
@@ -977,7 +996,7 @@ specific need in <a class="reference internal" href="birthday.html#toy_crypto.bi
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.16.1.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.24.0.
 </p></div>
       
     </div>

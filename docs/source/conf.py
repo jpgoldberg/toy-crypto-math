@@ -36,7 +36,7 @@ pyproject = toml["project"]
 project = "ToyCrypto"
 release = version
 author = ",".join([author["name"] for author in pyproject["authors"]])
-copyright = f"2024–2025 {author}"
+copyright = f"2024–2026 {author}"
 
 github_username = "jpgoldberg"
 github_repository = "toy-crypto-math"

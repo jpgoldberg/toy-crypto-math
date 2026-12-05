@@ -5,6 +5,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+## 0.6.2 2026-12-05
+
+This release is mostly about code and tooling improvements.
+Updating linters (ruff, mypy, adding pyrefly) meant that
+my previously passing code no longer did.
+
+There are, however, a few user facing changes,
+along with some substantial deprecations.
+
 ### Added
 
 - Tested with Python 3.14 and Python 3.15
